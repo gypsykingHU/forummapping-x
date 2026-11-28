@@ -12,7 +12,7 @@ SAFETY
     that did not mention us), stop at once, do not retry, and write engage/today.md so the reply
     can be posted by hand.
 """
-import csv, datetime, json, os, re, sys
+import csv, datetime, json, os, random, re, sys, time
 from requests_oauthlib import OAuth1Session
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,6 +24,8 @@ LOG = os.path.join(REPO, "state", "engage_log.csv")
 TODAY_MD = os.path.join(REPO, "engage", "today.md")
 DB = os.path.join(REPO, "content_database.csv")
 MAX_PER_DAY = 3
+MAX_JITTER_S = 420        # random 0-7 min delay before posting, so fire times are never exact
+BREAKER_N = 3             # this many refusals in a row halt the feature until engage/RESUME exists
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍]")
 URL = re.compile(r"https?://|www\.", re.I)
 
@@ -45,6 +47,14 @@ def log(tweet_id, map_id, status, detail=""):
         w.writerow([datetime.date.today().isoformat(), tweet_id, map_id, status, detail[:200]])
 
 
+def breaker_open():
+    if os.path.exists(os.path.join(REPO, "engage", "RESUME")) or not os.path.exists(LOG):
+        return False
+    with open(LOG, newline="", encoding="utf-8") as f:
+        st = [r["status"] for r in csv.DictReader(f) if r["status"] != "claimed"]
+    return len(st) >= BREAKER_N and all(x.startswith(("refused", "upload-failed")) for x in st[-BREAKER_N:])
+
+
 def oauth():
     return OAuth1Session(
         os.environ["X_API_KEY"], client_secret=os.environ["X_API_KEY_SECRET"],
@@ -54,6 +64,9 @@ def oauth():
 
 def main():
     live = "--live" in sys.argv
+    if breaker_open():
+        print("CIRCUIT BREAKER: last refusals in a row -- replies halted. Create engage/RESUME to re-enable.")
+        return
     if not os.path.exists(QUEUE):
         print("no engage/queue.json -- nothing to do"); return
     q = json.load(open(QUEUE, encoding="utf-8"))
@@ -65,7 +78,14 @@ def main():
     replies = q.get("replies", [])[:MAX_PER_DAY]
     session = oauth() if live else None
     manual = []
+    now = datetime.datetime.now(datetime.timezone.utc)
+    sent_this_run = 0
     for rp in replies:
+        if sent_this_run >= 1:
+            break                          # at most one reply per run; the cron fires several times a day
+        nb = rp.get("not_before")
+        if nb and now < datetime.datetime.fromisoformat(nb.replace("Z", "+00:00")):
+            print(f"not yet: {rp['tweet_id']} due {nb}"); continue
         tid, mid, title = str(rp["tweet_id"]), rp["map_id"], rp["title"].strip()
         row = db.get(mid)
         if tid in done:
@@ -80,6 +100,8 @@ def main():
         if not live:
             print(f"DRY RUN: would reply to {tid} with [{mid}] '{title}' + {os.path.basename(img)}")
             continue
+        time.sleep(random.uniform(0, MAX_JITTER_S))
+        sent_this_run += 1
         with open(img, "rb") as f:
             up = session.post("https://api.x.com/2/media/upload",
                               files={"media": (os.path.basename(img), f, "image/jpeg")},

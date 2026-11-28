@@ -61,3 +61,10 @@ newsletter-thread.yml (Wed 03:00 UTC) still use GitHub's schedule; move them to 
 - News fetch `30 6 * * 1` -> news-fetch.yml
 Every post is >= 90 minutes from its neighbours. Review after 2+ weeks: median impressions per type vs baselines
 (historical map ~1,600; Claude data map ~450; fact ~410; thread opener ~890). Re-run the Analytics pull workflow to measure.
+
+## Engage (daily replies, 2026-11-28) -- Europe/Brussels
+- Engage search `13 5 * * *` -> engage-search.yml (1 X search, ~$0.05; writes engage/candidates.json)
+- Claude task `forummapping-engage-picker` 05:44 -> writes engage/queue.json (1-3 random replies, random not_before times)
+- Engage reply `23 9,11,12,14,16,17,19,20 * * *` -> engage-reply.yml, body {"ref":"main","inputs":{"live":"true"}}
+  Each run posts at most one due reply after a random 0-7 min delay. Circuit breaker: 3 refusals in a row halt it (engage/RESUME re-enables). Refused replies land in engage/today.md.
+Budget: avg 2 replies/day ~ $0.95/mo + search $1.50/mo; max 3/day ~ $2.85/mo.
