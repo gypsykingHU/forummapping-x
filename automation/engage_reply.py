@@ -47,6 +47,79 @@ def log(tweet_id, map_id, status, detail=""):
         w.writerow([datetime.date.today().isoformat(), tweet_id, map_id, status, detail[:200]])
 
 
+# AUTO-PICK FALLBACK (Milan, 2026-11-28): if the Claude picker (daily intake task) has not
+# written today's queue -- e.g. no Claude credits -- the first reply run builds one itself
+# from engage/candidates.json by plain keyword matching. Conservative on purpose: 1-2
+# replies, a sensitive-topic blocklist, and a minimum match on a place/name or a year.
+CANDIDATES = os.path.join(REPO, "engage", "candidates.json")
+AUTO_MAX = 2
+BLOCK = re.compile(r"\b(kill\w*|dead|death\w*|died|dies|murder\w*|shoot\w*|bomb\w*|attack\w*|massacre|genocide|"
+                   r"terror\w*|war crime\w*|rape\w*|abuse\w*|victim\w*|hostage\w*|crash\w*|disaster\w*|earthquake|"
+                   r"flood\w*|election\w*|vote\w*|trump|biden|harris|maga|democrat\w*|republican\w*|gaza|israel\w*|"
+                   r"palestin\w*|hamas|netanyahu|putin|zelensk\w*|immigra\w*|migrant\w*|refugee\w*|nsfw|onlyfans|giveaway|"
+                   r"crypto|airdrop|promo\w*|discount|sale)\b", re.I)
+STOP = set("""the and for with from that this what when where which their there were have been into about
+than then they them your more most very just like over only also some such many much each other these those
+map maps history historical geography world country countries people today years year
+europe european europes america american asia africa""".split())
+
+
+def _tokens(text):
+    names = {w.lower() for w in re.findall(r"\b[A-Z][a-z]{3,}\b", text)} - STOP
+    years = set(re.findall(r"\b1[0-9]{3}\b|\b20[0-2][0-9]\b", text))
+    words = {w for w in re.findall(r"[a-z]{4,}", text.lower())} - STOP
+    return names, years, words
+
+
+def auto_queue(db, done, today):
+    if not os.path.exists(CANDIDATES):
+        return None
+    c = json.load(open(CANDIDATES, encoding="utf-8"))
+    if (c.get("fetched_at") or "")[:10] != today:
+        return None
+    maps = [r for r in db.values() if r["status"] == "active" and not r["filename"].startswith("owid-")]
+    used_maps, picks = set(), []
+    for item in c.get("items", []):
+        tid = str(item["tweet_id"])
+        if tid in done or BLOCK.search(item["text"]) or "http" in item["text"].split()[0:1]:
+            continue
+        names, years, words = _tokens(item["text"])
+        if not names and not years:
+            continue
+        best, best_score = None, 0
+        for r in maps:
+            if r["map_id"] in used_maps:
+                continue
+            title = r["title"].lower()
+            hay = f"{r['title']} {r['caption']} {r['region']}".lower()
+            t_hit = sum(1 for n in names if re.search(rf"\b{re.escape(n)}", title)) + sum(1 for y in years if y in title)
+            a_hit = sum(1 for n in names if re.search(rf"\b{re.escape(n)}", hay)) + sum(1 for y in years if y in hay)
+            w_hit = sum(1 for w in words if re.search(rf"\b{re.escape(w)}\b", title))
+            score = 4 * t_hit + 2 * a_hit + w_hit
+            # the map's TITLE must name the post's place/person/year, plus one more clue anywhere
+            if t_hit >= 1 and (a_hit + w_hit) >= 2 and score > best_score:
+                best, best_score = r, score
+        if best:
+            picks.append({"tweet_id": tid, "map_id": best["map_id"], "title": best["title"].strip(),
+                          "score": best_score})
+            used_maps.add(best["map_id"])
+    picks.sort(key=lambda p: -p["score"])
+    picks = picks[:random.randint(1, AUTO_MAX)]
+    now = datetime.datetime.now(datetime.timezone.utc)
+    end = now.replace(hour=19, minute=30, second=0, microsecond=0)
+    t, out = now, []
+    for i, p in enumerate(picks):
+        gap = 0 if i == 0 else 5400                       # >= 90 min between replies
+        room = (end - t).total_seconds() - gap
+        if room <= 0:
+            break
+        t = t + datetime.timedelta(seconds=gap + random.uniform(0, min(room, 3 * 3600)))
+        p["not_before"] = t.isoformat(timespec="seconds")
+        p.pop("score", None)
+        out.append(p)
+    return {"date": today, "source": "auto-fallback", "replies": out}
+
+
 def breaker_open():
     if os.path.exists(os.path.join(REPO, "engage", "RESUME")) or not os.path.exists(LOG):
         return False
@@ -67,14 +140,18 @@ def main():
     if breaker_open():
         print("CIRCUIT BREAKER: last refusals in a row -- replies halted. Create engage/RESUME to re-enable.")
         return
-    if not os.path.exists(QUEUE):
-        print("no engage/queue.json -- nothing to do"); return
-    q = json.load(open(QUEUE, encoding="utf-8"))
     today = datetime.date.today().isoformat()
-    if q.get("date") != today:
-        print(f"queue is dated {q.get('date')}, not {today} -- stale, skipping"); return
     db = {r["map_id"]: r for r in csv.DictReader(open(DB, newline="", encoding="utf-8"))}
     done = seen_ids()
+    q = json.load(open(QUEUE, encoding="utf-8")) if os.path.exists(QUEUE) else {}
+    if q.get("date") != today:
+        q = auto_queue(db, done, today)
+        if q is None:
+            print("no queue for today and no fresh candidates -- nothing to do"); return
+        os.makedirs(os.path.dirname(QUEUE), exist_ok=True)
+        json.dump(q, open(QUEUE, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        print(f"auto-picked {len(q['replies'])} reply target(s) (Claude picker had not run): "
+              + ", ".join(f"{r['tweet_id']}->{r['map_id']}" for r in q["replies"]))
     replies = q.get("replies", [])[:MAX_PER_DAY]
     session = oauth() if live else None
     manual = []

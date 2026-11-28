@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "forummapping-bot"
           git config user.email "forummapping-bot@users.noreply.github.com"
-          git add state/engage_log.csv engage/today.md 2>/dev/null || true
+          git add state/engage_log.csv engage/today.md engage/queue.json 2>/dev/null || true
           git commit -m "engage log $(date -u +%F)" || echo "nothing to commit"
           for a in 1 2 3; do
             git fetch origin main && git rebase origin/main && git push && break

@@ -99,7 +99,13 @@ SPACING_SECONDS = 20       # only matters if FACTS_PER_RUN is raised again
 # longest-rested) continues, so old facts keep circulating.
 FRESH_WINDOW = 4
 FRESH_MAX_IN_WINDOW = 3
-LOW_STOCK_USED_PCT = 90    # at/above this share of the bank used at least once, more facts must be written
+# LOW STOCK (Milan, 2026-11-28): measured as how long one full rotation of the bank lasts,
+# not as "% ever posted" (that rule fired permanently once every fact had gone out once,
+# forcing daily fact writing). Below LOW_STOCK_DAYS the intake task writes new facts until
+# the rotation is back to REFILL_TO_DAYS. Must stay above COOLDOWN_DAYS so no fact repeats early.
+FACTS_PER_DAY = 4          # cron-job.org: 10:37, 13:37, 16:37, 22:37 Brussels
+LOW_STOCK_DAYS = 90
+REFILL_TO_DAYS = 120
 
 
 def bank_status(rows):
@@ -107,6 +113,14 @@ def bank_status(rows):
     used = sum(1 for r in rows if int(r["times_posted"] or 0) > 0)
     pct = 100.0 * used / n if n else 100.0
     return n, used, pct
+
+
+def rotation_days(rows):
+    return len(rows) / FACTS_PER_DAY
+
+
+def low_stock(rows):
+    return rotation_days(rows) < LOW_STOCK_DAYS
 
 
 def _fresh_pick(rows):
@@ -136,15 +150,18 @@ def main():
 
     if "--status" in sys.argv:                 # used by the content tasks: no posting
         n, used, pct = bank_status(rows)
-        print(f"fact bank: {used}/{n} used at least once ({pct:.1f}%), {n - used} never posted; "
-              f"{'LOW STOCK -- write new facts' if pct >= LOW_STOCK_USED_PCT else 'ok'}")
+        days = rotation_days(rows)
+        need = max(0, int(REFILL_TO_DAYS * FACTS_PER_DAY) - n)
+        print(f"fact bank: {n} facts = {days:.0f}-day rotation at {FACTS_PER_DAY}/day; "
+              f"{used} used at least once ({pct:.1f}%), {n - used} never posted; "
+              + (f"LOW STOCK -- write {need} new facts" if low_stock(rows) else "ok, no new facts needed"))
         return
 
     n, used, pct = bank_status(rows)
     print(f"fact bank: {used}/{n} used at least once ({pct:.1f}%), {n - used} never posted")
-    if pct >= LOW_STOCK_USED_PCT:
-        print(f"LOW STOCK: {pct:.0f}% of the bank has been used (threshold {LOW_STOCK_USED_PCT}%) "
-              f"-- the daily intake/content-writer task should write new facts.")
+    if low_stock(rows):
+        print(f"LOW STOCK: the bank lasts {rotation_days(rows):.0f} days (< {LOW_STOCK_DAYS}) "
+              f"-- the daily intake task should write new facts.")
 
     posted = 0
     for i in range(FACTS_PER_RUN):

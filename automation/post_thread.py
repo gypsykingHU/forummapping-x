@@ -17,7 +17,7 @@ Usage:
   python3 automation/post_thread.py --dry-run
   python3 automation/post_thread.py
 """
-import json, os, sys, glob, shutil, time, mimetypes
+import csv, datetime, json, os, sys, glob, shutil, time, mimetypes
 from requests_oauthlib import OAuth1Session
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,6 +26,15 @@ SENT = os.path.join(REPO, "threads", "sent")
 POSTS_DIR = os.path.join(REPO, "Posts")
 MEDIA_UPLOAD = "https://api.x.com/2/media/upload"
 CREATE_POST = "https://api.x.com/2/tweets"
+
+# RECYCLE FALLBACK (Milan, 2026-11-28): if threads/queue/ is empty (e.g. no Claude
+# credits for a week), re-post the sent thread that has rested longest, as is, once it
+# has been off the timeline >= RECYCLE_MIN_DAYS. Fresh queued threads always go first.
+# Each recycle is reserved in threads/RECYCLE_LOG.csv BEFORE posting, so a refused
+# thread is never retried in a loop.
+THREAD_LOG = os.path.join(REPO, "threads", "THREAD_LOG.csv")
+RECYCLE_LOG = os.path.join(REPO, "threads", "RECYCLE_LOG.csv")
+RECYCLE_MIN_DAYS = 60
 
 
 def x_call(r, what="request"):
@@ -71,12 +80,63 @@ def upload_media(session, path):
     return d.get("data", d).get("id") or d.get("media_id_string")
 
 
+def _last_posted():
+    last = {}
+    for path, key in ((THREAD_LOG, "posted_date"), (RECYCLE_LOG, "date")):
+        if os.path.exists(path):
+            with open(path, newline="", encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    d = (r.get(key) or "")[:10]
+                    tid = r.get("thread_id", "")
+                    if d and d > last.get(tid, ""):
+                        last[tid] = d
+    return last
+
+
+def recycle_pick():
+    """Oldest-rested sent thread that is >= RECYCLE_MIN_DAYS old and whose images exist."""
+    last = _last_posted()
+    cutoff = (datetime.date.today() - datetime.timedelta(days=RECYCLE_MIN_DAYS)).isoformat()
+    best = None
+    for path in glob.glob(os.path.join(SENT, "*.json")):
+        tid = os.path.splitext(os.path.basename(path))[0]
+        d = last.get(tid)
+        if not d or d >= cutoff:
+            continue
+        try:
+            t = json.load(open(path))
+        except Exception:
+            continue
+        imgs = [p["image"] for p in t["posts"] if p.get("image")]
+        if any(i.startswith("owid-") or not os.path.exists(os.path.join(POSTS_DIR, i)) for i in imgs):
+            continue
+        if best is None or (d, tid) < best[0]:
+            best = ((d, tid), path)
+    return best[1] if best else None
+
+
+def reserve_recycle(tid):
+    new = not os.path.exists(RECYCLE_LOG)
+    with open(RECYCLE_LOG, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new:
+            w.writerow(["thread_id", "date"])
+        w.writerow([tid, datetime.date.today().isoformat()])
+
+
 def main():
     files = sorted(glob.glob(os.path.join(QUEUE, "*.json")))
-    if not files:
-        print("Thread queue is empty — nothing to post. Add more threads to threads/queue/.")
-        return
-    path = files[0]
+    recycled = False
+    if files:
+        path = files[0]
+    else:
+        path = recycle_pick()
+        if not path:
+            print("Thread queue is empty and no sent thread has rested "
+                  f"{RECYCLE_MIN_DAYS}+ days -- nothing to post.")
+            return
+        recycled = True
+        print(f"queue empty -- recycling {os.path.basename(path)} (rested longest)")
     thread = json.load(open(path))
 
     if "--dry-run" in sys.argv:
@@ -85,6 +145,8 @@ def main():
             print(f"  {i}. [{len(p['text'])} ch]{' +img' if p.get('image') else ''} {p['text'][:70]}")
         return
 
+    if recycled:
+        reserve_recycle(os.path.splitext(os.path.basename(path))[0])
     session = oauth()
     prev_id = None
     for i, post in enumerate(thread["posts"], 1):
@@ -100,6 +162,9 @@ def main():
         print(f"posted {i}/{len(thread['posts'])}: {prev_id}")
         time.sleep(3)
 
+    if recycled:
+        print(f"Recycled thread {thread['id']} complete: https://x.com/forummapping")
+        return
     os.makedirs(SENT, exist_ok=True)
     shutil.move(path, os.path.join(SENT, os.path.basename(path)))
     # keep threads/THREAD_LOG.csv current (exact posted date); never let log
