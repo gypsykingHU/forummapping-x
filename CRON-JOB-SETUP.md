@@ -68,3 +68,11 @@ Every post is >= 90 minutes from its neighbours. Review after 2+ weeks: median i
 - Engage reply `23 9,11,12,14,16,17,19,20 * * *` -> engage-reply.yml, body {"ref":"main","inputs":{"live":"true"}}
   Each run posts at most one due reply after a random 0-7 min delay. Circuit breaker: 3 refusals in a row halt it (engage/RESUME re-enables). Refused replies land in engage/today.md.
 Budget: avg 2 replies/day ~ $0.95/mo + search $1.50/mo; max 3/day ~ $2.85/mo.
+
+## Autonomy update (2026-11-28)
+- Newsletter `0 16 * * 1` -> newsletter.yml; Newsletter thread `0 4 * * 3` -> newsletter-thread.yml (GitHub schedules removed).
+- Claude engage picker merged into the daily intake task (07:33). If it doesn't run, engage-reply auto-picks from candidates by keyword (conservative, 1-2 replies).
+- Threads: if threads/queue/ is empty, post_thread.py re-posts the longest-rested sent thread (>= 60 days old), logged in threads/RECYCLE_LOG.csv. Fresh threads always go first.
+- Facts: LOW STOCK now means the bank lasts < 90 days at 4/day (refill to 120 days); 1,106 facts = 276 days.
+- No URLs in thread posts (a link post costs $0.20 vs $0.015).
+Result: every product keeps posting for weeks with zero Claude runs.
