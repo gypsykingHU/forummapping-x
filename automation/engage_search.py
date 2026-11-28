@@ -6,6 +6,8 @@ $0.01 each; plain posts cost $0.005 each) -> about $0.05 a day. Writes engage/ca
 for the Claude picker task. Posts nothing.
 """
 import datetime, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import engage_insights
 from requests_oauthlib import OAuth1Session
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -22,9 +24,10 @@ def oauth():
 
 
 def main():
-    r = oauth().get("https://api.x.com/2/tweets/search/recent", params={
+    session = oauth()
+    r = session.get("https://api.x.com/2/tweets/search/recent", params={
         "query": QUERY, "max_results": MAX_RESULTS, "sort_order": "relevancy",
-        "tweet.fields": "created_at,public_metrics,lang,author_id"})
+        "tweet.fields": "created_at,public_metrics,lang,author_id,attachments,entities"})
     if not r.ok:
         sys.exit(f"search failed {r.status_code}: {r.text[:300]}")
     data = r.json().get("data", [])
@@ -42,6 +45,14 @@ def main():
     with open(os.path.join(REPO, "engage", "candidates.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
     print(f"{len(items)} candidates -> engage/candidates.json (approx ${out['approx_cost_usd']})")
+    # learning loop: never let it break the search itself
+    for step in (lambda: engage_insights.archive(data, out["fetched_at"]),
+                 lambda: engage_insights.measure_replies(session),
+                 lambda: engage_insights.report()):
+        try:
+            step()
+        except Exception as e:
+            print(f"insights step failed (search unaffected): {e}")
 
 
 if __name__ == "__main__":

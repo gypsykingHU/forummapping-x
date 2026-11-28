@@ -1,4 +1,4 @@
-name: Engage - daily search (1 call, ~$0.05)
+name: Engage - daily search + insights (~$0.06)
 
 on:
   # Fired once a day by cron-job.org (workflow_dispatch). Posts nothing: it only writes
@@ -32,6 +32,7 @@ jobs:
         run: |
           git config user.name "forummapping-bot"
           git config user.email "forummapping-bot@users.noreply.github.com"
+          git add engage/candidates.json engage/history/ state/engage_results.csv reports/ENGAGE-REPORT.md 2>/dev/null || true
           git add engage/candidates.json
           git commit -m "engage candidates $(date -u +%F)" || echo "nothing to commit"
           for a in 1 2 3; do
