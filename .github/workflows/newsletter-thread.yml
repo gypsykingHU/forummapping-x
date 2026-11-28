@@ -1,9 +1,7 @@
 name: Newsletter thread
 
 on:
-  schedule:
-    # ~36h after the Monday newsletter
-    - cron: '0 3 * * 3'       # Wednesday 03:00 UTC ≈ 36h after the Monday send
+  # No GitHub schedule: fired Wednesdays 04:00 Brussels by cron-job.org (see CRON-JOB-SETUP.md)
   workflow_dispatch:
     inputs:
       dry_run:

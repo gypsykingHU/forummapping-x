@@ -1,9 +1,7 @@
 name: Newsletter
 
 on:
-  schedule:
-    # Weekly, Monday 15:00 UTC ≈ 11am US Eastern
-    - cron: '0 15 * * 1'      # Mondays 15:00 UTC — weekly, per Plan A
+  # No GitHub schedule: fired Mondays 16:00 Brussels (= 15:00 UTC in winter) by cron-job.org (see CRON-JOB-SETUP.md)
   workflow_dispatch:
     inputs:
       dry_run:
