@@ -22,17 +22,26 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - name: Search candidates
+        continue-on-error: true
         env:
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_KEY_SECRET: ${{ secrets.X_API_KEY_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
         run: python automation/engage_search.py
+      - name: Measure own posts + followers (owned reads, capped ~$0.55/mo)
+        continue-on-error: true
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_KEY_SECRET: ${{ secrets.X_API_KEY_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: python automation/perf_tracker.py
       - name: Commit candidates
         run: |
           git config user.name "forummapping-bot"
           git config user.email "forummapping-bot@users.noreply.github.com"
-          git add engage/candidates.json engage/history/ state/engage_results.csv reports/ENGAGE-REPORT.md 2>/dev/null || true
+          for p in engage/history state/engage_results.csv reports/ENGAGE-REPORT.md state/followers.csv state/post_perf.csv state/insights_spend.csv reports/PERFORMANCE-REPORT.md; do [ -e "$p" ] && git add "$p"; done; true
           git add engage/candidates.json
           git commit -m "engage candidates $(date -u +%F)" || echo "nothing to commit"
           for a in 1 2 3; do
