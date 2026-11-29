@@ -1,10 +1,3 @@
-posted fact [FT-0015]: The shortest war in recorded history: Britain vs Zanzibar, 1896. Durat
-done: 1 fact(s) posted
-
-=== 2026-11-17T12:37:26Z  run 1143  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
 state: FT-0258 recorded on main (attempt 1)
 posted fact [FT-0258]: In 1986, Cameroon's Lake Nyos suddenly released a cloud of carbon diox
 done: 1 fact(s) posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0187 recorded on main (attempt 1)
 posted fact [FT-0187]: Global literacy has passed 87% — but in parts of the Sahel, fewer than
+done: 1 fact(s) posted
+
+=== 2026-11-29T21:37:35Z  run 1193  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0472 recorded on main (attempt 1)
+posted fact [FT-0472]: Cyprus still hosts sovereign British military bases, Akrotiri and Dhek
 done: 1 fact(s) posted
 
