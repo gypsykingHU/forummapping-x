@@ -1,0 +1,13 @@
+post_id,created_at,hour_brussels,weekday,type,ref_id,category,era,source,has_media,impressions,likes,reposts,replies,quotes,bookmarks,age_hours,measured
+2126135804636623088,2026-11-27T02:07:32.000Z,3,Fri,map,FM-0093,Empires & borders,Early modern,original library,True,5431,91,13,0,0,17,50,2026-11-29
+2126090548268453921,2026-11-26T23:07:42.000Z,0,Thu,map,FM-0680,Economy & society,Modern,new Claude Map,True,436,1,0,0,0,0,53,2026-11-29
+2126067862661931498,2026-11-26T21:37:33.000Z,22,Thu,fact,FT-0356,,,,False,453,2,0,0,0,0,55,2026-11-29
+2126045209146396707,2026-11-26T20:07:32.000Z,21,Thu,map,FM-0216,Empires & borders,Various,original library,True,742,8,1,0,0,3,56,2026-11-29
+2125999910902231539,2026-11-26T17:07:32.000Z,18,Thu,map,FM-0151,Empires & borders,Various,original library,True,2634,24,1,0,0,4,59,2026-11-29
+2125977251166421444,2026-11-26T15:37:30.000Z,16,Thu,fact,FT-0085,,,,False,377,2,0,0,0,0,61,2026-11-29
+2125954619813544075,2026-11-26T14:07:34.000Z,15,Thu,map,FM-0329,Economy & society,Modern,original library,True,1382,20,3,0,0,11,62,2026-11-29
+2125932004109856837,2026-11-26T12:37:42.000Z,13,Thu,fact,FT-0244,,,,False,389,1,0,0,0,0,64,2026-11-29
+2125909319229079680,2026-11-26T11:07:33.000Z,12,Thu,map,FM-0266,Wars & conflicts,WWII,original library,True,3648,51,3,1,0,19,65,2026-11-29
+2125886663394029923,2026-11-26T09:37:32.000Z,10,Thu,fact,FT-0442,,,,False,391,1,0,0,0,0,67,2026-11-29
+2125864014802506116,2026-11-26T08:07:32.000Z,9,Thu,map,FM-0175,Empires & borders,Modern,original library,True,3054,61,4,3,1,14,68,2026-11-29
+2125818764994523154,2026-11-26T05:07:44.000Z,6,Thu,map,FM-0679,Demographics & language,Modern,new Claude Map,True,415,1,0,0,0,0,71,2026-11-29
