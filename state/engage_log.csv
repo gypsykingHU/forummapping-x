@@ -1,0 +1,3 @@
+date,tweet_id,map_id,status,detail
+2026-11-29,2125217824688021779,FM-0664,claimed,
+2026-11-29,2125217824688021779,FM-0664,refused-403,"{""detail"":""You can only reply to or quote posts where you are mentioned or are the author."",""status"":403,""title"":""Authorization Error"",""type"":""https://api.x.com/2/problems/not-authorized-for-resource"""
