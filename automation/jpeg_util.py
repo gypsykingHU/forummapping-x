@@ -9,7 +9,6 @@ Rules (Milan, 2026-11-20):
     otherwise Posts_jpeg/<stem>.jpg.
 """
 import os
-from PIL import Image
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS = os.path.join(REPO, "Posts")
@@ -23,6 +22,7 @@ def is_jpeg(name):
 
 
 def to_jpeg(src, dst, quality=QUALITY):
+    from PIL import Image   # lazy: the GitHub runners that only need jpeg_path() have no Pillow
     """Convert any PIL-readable image to a high-quality sRGB JPEG (alpha flattened onto white).
     4:4:4 chroma keeps map text and thin borders crisp. Returns (width, height)."""
     im = Image.open(src)
