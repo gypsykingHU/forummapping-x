@@ -1,10 +1,3 @@
-done: 1 fact(s) posted
-
-=== 2026-11-17T09:37:34Z  run 1142  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
-state: FT-0015 recorded on main (attempt 1)
 posted fact [FT-0015]: The shortest war in recorded history: Britain vs Zanzibar, 1896. Durat
 done: 1 fact(s) posted
 
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0037 recorded on main (attempt 1)
 posted fact [FT-0037]: Kazakhstan is the world's largest landlocked country — bigger than all
+done: 1 fact(s) posted
+
+=== 2026-11-29T15:37:33Z  run 1192  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0187 recorded on main (attempt 1)
+posted fact [FT-0187]: Global literacy has passed 87% — but in parts of the Sahel, fewer than
 done: 1 fact(s) posted
 
