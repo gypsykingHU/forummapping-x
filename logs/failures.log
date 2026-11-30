@@ -1,10 +1,3 @@
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
-state: FT-0456 recorded on main (attempt 1)
-posted fact [FT-0456]: Magazine" comes from the Arabic "makhazin," meaning storehouses, filte
-done: 1 fact(s) posted
-
-=== 2026-11-17T21:37:28Z  run 1145  status=success
-facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
 state: FT-0330 recorded on main (attempt 1)
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0369 recorded on main (attempt 1)
 posted fact [FT-0369]: Standardized shipping containers, introduced in the 1950s, cut the cos
+done: 1 fact(s) posted
+
+=== 2026-11-30T12:37:38Z  run 1195  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0198 recorded on main (attempt 1)
+posted fact [FT-0198]: Malaria still kills hundreds of thousands of people a year — and the d
 done: 1 fact(s) posted
 
