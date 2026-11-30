@@ -1,0 +1,1 @@
+- 2026-11-30: no change, sample too small (only 'map' group has >=10 posts, median 1271 impr; no per-topic split; engage topic signal is median 0 likes, no replies measured yet). Kept historical-first thread selection.
