@@ -50,6 +50,7 @@ def resolve(token):
         print(f"route: Instagram Login, account @{d.get('username')}")
         return f"https://graph.instagram.com/{V}", d.get("user_id") or d["id"], token, "ig"
     fb = f"https://graph.facebook.com/{V}"
+    ig_err = r.text[:200]
     r = requests.get(f"{fb}/me/accounts", params={"fields": "name,access_token,instagram_business_account{id,username}", "access_token": token}, timeout=30)
     if r.ok:
         for p in r.json().get("data", []):
@@ -62,8 +63,12 @@ def resolve(token):
         ig = r2.json()["instagram_business_account"]
         print(f"route: Facebook Page token, account @{ig.get('username')}")
         return fb, ig["id"], token, "fb"
-    fail("IG_ACCESS_TOKEN works on neither route. Instagram said: " + r.text[:200]
-         + " | Facebook said: " + (r2.text[:200] if not r2.ok else "no Instagram account linked to this Page/user"))
+    pages = r.json().get("data", []) if r.ok else None
+    hint = ("This is a Facebook user token that can see NO Facebook Pages -- link the Instagram account to a "
+            "Facebook Page (or use an Instagram Login token starting IGAA)." if pages == [] else
+            "No Page with a linked Instagram professional account was found.")
+    fail(f"IG_ACCESS_TOKEN works on neither route. {hint} Instagram said: {ig_err} | Facebook said: "
+         + (r.text[:150] if not r.ok else f"{len(pages or [])} page(s)") + " / " + r2.text[:150])
 
 
 def refresh_ig_token(token):
