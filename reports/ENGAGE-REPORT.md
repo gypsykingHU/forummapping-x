@@ -1,5 +1,5 @@
 # Engage report: what the community engages with (last 30 days)
-_Generated 2026-11-29 from 10 viral posts seen by the daily engage search._
+_Generated 2026-11-30 from 13 viral posts seen by the daily engage search._
 
 ## By topic
 
@@ -7,22 +7,26 @@ _Generated 2026-11-29 from 10 viral posts seen by the daily engage search._
 |---|---|---|---|---|
 | Empires & borders | 2 | 0 | 0 | 28 |
 | Other | 5 | 0 | 0 | 46 |
-| Religion & culture | 1 | 0 | 0 | 33 |
+| Religion & culture | 2 | 0 | 0 | 32 |
 | Demographics & language | 1 | 0 | 0 | 33 |
-| Geography & nature | 4 | 0 | 0 | 26 |
+| Geography & nature | 6 | 0 | 0 | 26 |
+| Ancient & medieval | 1 | 0 | 0 | 35 |
+| Modern politics | 1 | 0 | 0 | 15 |
 
 ## By format
 
 | Group | Posts | Median likes | Median reposts | Median impressions |
 |---|---|---|---|---|
-| image/video attached | 10 | 0 | 0 | 34 |
-| no question | 10 | 0 | 0 | 34 |
-| no year | 10 | 0 | 0 | 34 |
-| no numbers | 10 | 0 | 0 | 34 |
-| no external link | 10 | 0 | 0 | 34 |
-| hashtags | 10 | 0 | 0 | 34 |
+| image/video attached | 12 | 0 | 0 | 32 |
+| no question | 13 | 0 | 0 | 33 |
+| no year | 13 | 0 | 0 | 33 |
+| no numbers | 13 | 0 | 0 | 33 |
+| no external link | 13 | 0 | 0 | 33 |
+| hashtags | 12 | 0 | 0 | 32 |
 | medium (100-200) | 2 | 0 | 0 | 47 |
-| long (>200) | 8 | 0 | 0 | 32 |
+| long (>200) | 11 | 0 | 0 | 31 |
+| text only | 1 | 0 | 0 | 35 |
+| no hashtags | 1 | 0 | 0 | 35 |
 
 ## By posting time (when the viral post was created)
 
@@ -31,8 +35,9 @@ _Generated 2026-11-29 from 10 viral posts seen by the daily engage search._
 | 12-14h Brussels | 1 | 0 | 0 | 48 |
 | 15-17h Brussels | 4 | 0 | 0 | 34 |
 | 00-02h Brussels | 2 | 0 | 0 | 34 |
-| 21-23h Brussels | 2 | 0 | 0 | 42 |
-| 18-20h Brussels | 1 | 0 | 0 | 27 |
+| 21-23h Brussels | 3 | 0 | 0 | 31 |
+| 18-20h Brussels | 2 | 0 | 0 | 21 |
+| 06-08h Brussels | 1 | 0 | 0 | 35 |
 
 ## Top 10 posts by likes
 
