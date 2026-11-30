@@ -1,5 +1,5 @@
 # Post by hand today (X refused the automated reply)
 
-- Reply to https://x.com/i/status/2126013383547965943
-  - image: (2) Instagram - Google Chrome 9_12_2025 1_19_16 PM.png (JPEG: (2) Instagram - Google Chrome 9_12_2025 1_19_16 PM.jpg)
-  - text: West and South Asia in 1000
+- Reply to https://x.com/i/status/2124891556469739996
+  - image: (3) Instagram - Google Chrome 10_19_2025 2_56_28 PM.png (JPEG: (3) Instagram - Google Chrome 10_19_2025 2_56_28 PM.jpg)
+  - text: West and South Asia in 1700
