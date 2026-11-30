@@ -1,10 +1,3 @@
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
-state: FT-0145 recorded on main (attempt 1)
-posted fact [FT-0145]: The US bought the Virgin Islands from Denmark in 1917 for $25 million 
-done: 1 fact(s) posted
-
 === 2026-11-18T12:37:36Z  run 1147  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0090 recorded on main (attempt 1)
 posted fact [FT-0090]: China, nearly as wide as the continental US, uses a single time zone. 
+done: 1 fact(s) posted
+
+=== 2026-11-30T21:37:38Z  run 1197  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0323 recorded on main (attempt 1)
+posted fact [FT-0323]: Tokyo's greater metropolitan area holds an estimated 37 million people
 done: 1 fact(s) posted
 
