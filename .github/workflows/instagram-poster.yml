@@ -1,0 +1,47 @@
+name: Instagram poster (1/day)
+
+on:
+  # Fired daily 20:00 Brussels by cron-job.org (workflow_dispatch). Run manually with
+  # dry_run=true to check the token and preview the next post without publishing.
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (check token, preview next post, publish nothing)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Post to Instagram
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          FLAG=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then FLAG="--dry-run"; fi
+          python automation/ig_post.py $FLAG
+      - name: Save log
+        if: always()
+        run: |
+          git config user.name "forummapping-bot"
+          git config user.email "forummapping-bot@users.noreply.github.com"
+          [ -e state/ig_log.csv ] && git add state/ig_log.csv
+          git commit -m "instagram $(date -u +%F)" || echo "nothing to commit"
+          for a in 1 2 3; do
+            git fetch origin main && git rebase origin/main && git push && break
+            git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          true
