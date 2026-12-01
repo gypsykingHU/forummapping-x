@@ -5,3 +5,5 @@ date,what,reads,usd
 2026-11-30,own posts 48-72h,12,0.0120
 2026-12-01,users/me,1,0.0010
 2026-12-01,own posts 48-72h,12,0.0120
+2026-12-01,mentions users/me,1,0.0010
+2026-12-01,mentions read,9,0.0450
