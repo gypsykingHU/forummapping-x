@@ -76,3 +76,14 @@ Budget: avg 2 replies/day ~ $0.95/mo + search $1.50/mo; max 3/day ~ $2.85/mo.
 - Facts: LOW STOCK now means the bank lasts < 90 days at 4/day (refill to 120 days); 1,106 facts = 276 days.
 - No URLs in thread posts (a link post costs $0.20 vs $0.015).
 Result: every product keeps posting for weeks with zero Claude runs.
+
+## Engage replaced (2026-12-01)
+X's API refuses replies to posts that don't mention us ("You can only reply to or quote posts where you
+are mentioned or are the author"), so replying to viral posts is gone (engage_reply.py, engage-reply.yml,
+engage/queue.json and the Claude picker step removed).
+- Trend watch `13 5 * * *` -> engage-search.yml (filename kept so the cron URL stays valid) runs
+  automation/trend_watch.py: 1 search of verified map/history posts with images (or trends/watch_accounts.txt
+  handles if that file exists), writes trends/today.json. post_to_x.py gives up to 2 daytime map slots
+  (12/15/18/21h) to maps matching those viral topics; a topic boosted once rests 3 days, a map 30 days.
+- Mentions `23 10,14,18,21 * * *` -> mentions-reply.yml: replies to people who tag @forummapping asking for
+  a map, with the best matching map (title + image). Max 5/day, 1 per person/day, $0.95/month cap.

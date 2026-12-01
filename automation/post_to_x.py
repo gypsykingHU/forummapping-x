@@ -228,6 +228,49 @@ def _recent_streak(active):
     return n, ("owid" if streak_is_owid else "original")
 
 
+# TREND LANE (Milan, 2026-12-01): trends/today.json (written daily by trend_watch.py) lists
+# today's viral topics in our niche with matching maps. Up to TREND_SLOTS_PER_DAY of the
+# daytime map slots go to them -- one topic per slot, a map only if it has rested
+# TREND_MAP_REST_DAYS. trend_watch already drops topics boosted in the last 3 days, so a story
+# that stays viral for days doesn't bring the same content back. Posting frequency is unchanged.
+TREND_SLOTS_PER_DAY = 2
+TREND_HOURS = {12, 15, 18, 21}       # Brussels slot hours eligible for a trend post
+TREND_MAP_REST_DAYS = 30
+
+
+def _trend_pick(active):
+    import json
+    from zoneinfo import ZoneInfo
+    path = os.path.join(REPO, "trends", "today.json")
+    if not os.path.exists(path):
+        return None
+    try:
+        t = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return None
+    now = datetime.datetime.now(ZoneInfo("Europe/Brussels"))
+    if t.get("date") != datetime.date.today().isoformat() or now.hour not in TREND_HOURS:
+        return None
+    by_id = {r["map_id"]: r for r in active}
+    today = datetime.date.today().isoformat()
+    used_topics, used = set(), 0
+    for topic in t.get("topics", []):
+        if any((by_id.get(m, {}).get("last_posted") or "")[:10] == today for m in topic["maps"]):
+            used_topics.add(topic["topic"]); used += 1
+    if used >= TREND_SLOTS_PER_DAY:
+        return None
+    cutoff = (datetime.date.today() - datetime.timedelta(days=TREND_MAP_REST_DAYS)).isoformat()
+    for topic in t.get("topics", []):
+        if topic["topic"] in used_topics:
+            continue
+        for mid in topic["maps"]:
+            r = by_id.get(mid)
+            if r and (r.get("last_posted") or "")[:10] < cutoff:
+                print(f"trend slot: viral topic '{topic['topic']}' -> {mid} ({r['title'][:60]})")
+                return r
+    return None
+
+
 def pick_row(rows):
     """Choose a map so that, over time, the split between original/historical
     maps and Our World in Data maps tracks their share of the active library
@@ -284,6 +327,10 @@ def pick_row(rows):
     active = [r for r in rows if r["status"] == "active" and r["caption"].strip() and not is_owid(r)]
     if not active:
         sys.exit("No active rows in database.")
+
+    trend = _trend_pick(active)
+    if trend is not None:
+        return trend
 
     # NEW-MAP LANE (Approved Maps pipeline, 2026-10-18). Maps ingested from
     # Claude Maps/Approved Maps that have never been posted go out first, oldest

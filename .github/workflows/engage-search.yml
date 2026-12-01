@@ -1,4 +1,4 @@
-name: Engage - daily search + insights (~$0.06)
+name: Trend watch - daily viral check + insights (~$0.06)
 
 on:
   # Fired once a day by cron-job.org (workflow_dispatch). Posts nothing: it only writes
@@ -28,7 +28,7 @@ jobs:
           X_API_KEY_SECRET: ${{ secrets.X_API_KEY_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
-        run: python automation/engage_search.py
+        run: python automation/trend_watch.py
       - name: Measure own posts + followers (owned reads, capped ~$0.55/mo)
         continue-on-error: true
         env:
@@ -41,9 +41,9 @@ jobs:
         run: |
           git config user.name "forummapping-bot"
           git config user.email "forummapping-bot@users.noreply.github.com"
-          for p in engage/history state/engage_results.csv reports/ENGAGE-REPORT.md state/followers.csv state/post_perf.csv state/insights_spend.csv reports/PERFORMANCE-REPORT.md; do [ -e "$p" ] && git add "$p"; done; true
+          for p in trends/today.json state/trend_log.csv engage/history state/engage_results.csv reports/ENGAGE-REPORT.md state/followers.csv state/post_perf.csv state/insights_spend.csv reports/PERFORMANCE-REPORT.md; do [ -e "$p" ] && git add "$p"; done; true
           git add engage/candidates.json
-          git commit -m "engage candidates $(date -u +%F)" || echo "nothing to commit"
+          git commit -m "trend watch $(date -u +%F)" || echo "nothing to commit"
           for a in 1 2 3; do
             git fetch origin main && git rebase origin/main && git push && break
             git rebase --abort 2>/dev/null || true; sleep 5
