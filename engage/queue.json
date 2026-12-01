@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "replies": [
     {
-      "tweet_id": "2126013383547965943",
-      "map_id": "FM-0006",
-      "title": "West and South Asia in 1000",
-      "not_before": "2026-11-30T12:05:00Z"
+      "tweet_id": "2126435222212505764",
+      "map_id": "FM-0109",
+      "title": "Latin America 1800 vs. 1830",
+      "not_before": "2026-12-01T09:37:00Z"
     },
     {
-      "tweet_id": "2124891556469739996",
-      "map_id": "FM-0324",
-      "title": "West and South Asia in 1700",
-      "not_before": "2026-11-30T18:27:00Z"
+      "tweet_id": "2127151837405118523",
+      "map_id": "FM-0661",
+      "title": "Europe in 1453: The Fall of Constantinople",
+      "not_before": "2026-12-01T19:13:00Z"
     }
   ]
 }
