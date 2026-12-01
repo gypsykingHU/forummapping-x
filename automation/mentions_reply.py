@@ -27,7 +27,7 @@ LOG = os.path.join(REPO, "state", "mentions_log.csv")
 SPEND = os.path.join(REPO, "state", "insights_spend.csv")
 MAX_REPLIES_PER_DAY = 5
 READ_USD, REPLY_USD = 0.005, 0.015
-MONTHLY_CAP_USD = 0.95
+MONTHLY_CAP_USD = 2.30          # mentions get priority inside the $3 budget; trend searches use the rest
 REQUEST = re.compile(r"\bmaps?\b|\b1[0-9]{3}\b|\b20[0-2][0-9]\b", re.I)   # asks for a map, or names a year
 ASKING = re.compile(r"\?|\b(do you have|got (a|any)|any (map|chance)|can you|could you|is there|share|show|please|pls|looking for|need a)\b", re.I)
 

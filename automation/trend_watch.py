@@ -115,7 +115,61 @@ def build_trends(items, db):
           + ", ".join(f"{t['topic']}->{t['maps'][0]}" for t in topics))
 
 
+# BUDGET (Milan, 2026-12-01): the whole engage/insights addition must stay within $3/month.
+# Mentions get priority (community-facing), then own-post tracking; trend searches use what is
+# left. Each run projects this month's mentions + tracking spend from the pace so far
+# (state/insights_spend.csv) and only searches if the remaining budget allows, spread evenly
+# over the month. A skipped day costs $0 and the map poster simply has no trend slots that day.
+MONTHLY_BUDGET_USD = 3.00
+SEARCH_USD = 0.05             # 10 posts x $0.005
+SPEND = os.path.join(REPO, "state", "insights_spend.csv")
+
+
+def search_allowed_today():
+    import calendar
+    today = datetime.date.today()
+    month = today.isoformat()[:7]
+    days_in_month = calendar.monthrange(today.year, today.month)[1]
+    mentions, tracking, searches = 0.0, 0.0, 0
+    if os.path.exists(SPEND):
+        with open(SPEND, newline="") as f:
+            for r in csv.DictReader(f):
+                if not r["date"].startswith(month):
+                    continue
+                if r["what"].startswith("trend search"):
+                    searches += 1
+                elif r["what"].startswith("mentions"):
+                    mentions += float(r["usd"])
+                else:
+                    tracking += float(r["usd"])
+    day = today.day
+    pace = lambda x: x / max(day - 1, 1) * days_in_month
+    # projections, never above each job's own hard cap (mentions $2.30, tracking $0.55)
+    if day > 1:
+        projected_others = min(pace(mentions), 2.30) + min(pace(tracking), 0.55)
+    else:                          # no history yet this month: assume the caps
+        projected_others = 2.30 + 0.45
+    budget_left = MONTHLY_BUDGET_USD - projected_others
+    allowed_month = max(0, int(budget_left / SEARCH_USD))
+    allowed_by_today = allowed_month * day / days_in_month
+    ok = searches < allowed_by_today
+    print(f"budget: others projected ${projected_others:.2f}/mo -> room for {allowed_month} searches this month; "
+          f"{searches} done, {allowed_by_today:.1f} allowed by today -> {'SEARCH' if ok else 'skip today'}")
+    return ok
+
+
+def log_search(n_results):
+    new = not os.path.exists(SPEND)
+    with open(SPEND, "a", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new:
+            w.writerow(["date", "what", "reads", "usd"])
+        w.writerow([datetime.date.today().isoformat(), "trend search", n_results, f"{0.005 * n_results:.4f}"])
+
+
 def main():
+    if "--force" not in sys.argv and not search_allowed_today():
+        return
     session = oauth()
     query = build_query()
     params = {"query": query, "max_results": MAX_RESULTS, "sort_order": "relevancy",
@@ -128,6 +182,7 @@ def main():
     if not r.ok:
         sys.exit(f"search failed {r.status_code}: {r.text[:300]}")
     data = r.json().get("data", [])
+    log_search(len(data))
     items = []
     for t in data:
         m = t.get("public_metrics", {})

@@ -87,3 +87,6 @@ engage/queue.json and the Claude picker step removed).
   (12/15/18/21h) to maps matching those viral topics; a topic boosted once rests 3 days, a map 30 days.
 - Mentions `23 10,14,18,21 * * *` -> mentions-reply.yml: replies to people who tag @forummapping asking for
   a map, with the best matching map (title + image). Max 5/day, 1 per person/day, $0.95/month cap.
+- Budget (2026-12-01): engage/insights addition capped at $3/month. Mentions cap $2.30, own-post tracking cap
+  $0.55; trend_watch.py searches only as often as the remaining budget allows (projected from the month's
+  pace in state/insights_spend.csv, spread evenly). Daily when mentions are quiet, every few days when busy.
