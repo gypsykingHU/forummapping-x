@@ -1,107 +1,107 @@
 {
- "fetched_at": "2026-12-01T04:13:37+00:00",
- "query": "(map OR maps OR history OR geography OR borders OR empire OR empires OR cartography) lang:en -is:retweet -is:reply -is:quote -from:forummapping",
+ "fetched_at": "2026-12-02T04:13:54+00:00",
+ "query": "(map OR maps) (history OR historical OR empire OR borders OR century OR kingdom OR war) has:images is:verified lang:en -is:retweet -is:reply -is:quote -from:forummapping -#mapper -#mapping -#fyp -#memes -#dankmemes",
  "approx_cost_usd": 0.05,
  "items": [
   {
-   "tweet_id": "2126842431190798662",
-   "url": "https://x.com/i/status/2126842431190798662",
-   "created_at": "2026-11-29T00:55:25.000Z",
-   "text": "Longest land borders between two countries #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes Pacifikaaner Islander scholar https://t.co/2CYtxSbTzY",
+   "tweet_id": "2127164965362524163",
+   "url": "https://x.com/i/status/2127164965362524163",
+   "created_at": "2026-11-29T22:17:03.000Z",
+   "text": "📗📌KURDISH DYNASTIES, KINGDOMS AND EMPIRES THROUGHOUT HISTORY\n\n1. ANCIENT PEOPLES, KINGDOMS AND CIVILIZATIONS OF MESOPOTAMIA AND THE ZAGROS\n\n1. The Medes (7th–6th centuries BCE; approximately 678–550 BCE)\n\nThe Medes established a powerful empire across western Iran and the https://t.co/bZ99oZr2gY",
+   "likes": 51,
+   "reposts": 15,
+   "replies": 5,
+   "impressions": 3535
+  },
+  {
+   "tweet_id": "2125515130574188970",
+   "url": "https://x.com/i/status/2125515130574188970",
+   "created_at": "2026-11-25T09:01:11.000Z",
+   "text": "Declassified 1970 Khmer Empire Map Created By The CIA\n\nThis 1970 CIA-produced map of the Khmer Empire is a historical-political map showing the territorial reach of the medieval Khmer state centered in present-day Cambodia. It compares two different periods of Khmer influence:\n\n- https://t.co/ng5BzNVqHN",
+   "likes": 23,
+   "reposts": 10,
+   "replies": 2,
+   "impressions": 5688
+  },
+  {
+   "tweet_id": "2127462986734350775",
+   "url": "https://x.com/i/status/2127462986734350775",
+   "created_at": "2026-11-30T18:01:17.000Z",
+   "text": "A \"Greater Israel\" Map From Wikimedia. \n\nThe “Greater Israel” narrative is a modern conspiracy theory that falsely claims Israel seeks to expand its borders to encompass large parts of the Middle East,  from the Nile River in Egypt to the Euphrates River in Iraq. \n\nThis idea is https://t.co/RJU69rltop",
+   "likes": 35,
+   "reposts": 4,
+   "replies": 17,
+   "impressions": 12179
+  },
+  {
+   "tweet_id": "2127163705058095251",
+   "url": "https://x.com/i/status/2127163705058095251",
+   "created_at": "2026-11-29T22:12:02.000Z",
+   "text": "Look at Europe on this 1989 map. Some of these borders survived long enough to appear in our parents' school atlases, then disappeared within a few years.\n\nThere were two Germanys. Berlin was divided, with West Berlin surrounded by East German territory. Czechoslovakia was one https://t.co/t6dbU9sYPO",
+   "likes": 16,
+   "reposts": 3,
+   "replies": 4,
+   "impressions": 19916
+  },
+  {
+   "tweet_id": "2126013018031194115",
+   "url": "https://x.com/i/status/2126013018031194115",
+   "created_at": "2026-11-26T17:59:37.000Z",
+   "text": "The economic divide of the Austro-Hungarian Empire in 1910, just before the Great War\n\nWhile Vienna and Bohemia were industrial powerhouses rivaling Western Europe, peripheral regions like Dalmatia lagged waaay behind.\n\nMuch has changed on map of Europe till then. But, a shadow https://t.co/4pEpnCXjTb",
+   "likes": 18,
+   "reposts": 1,
+   "replies": 0,
+   "impressions": 1298
+  },
+  {
+   "tweet_id": "2127794947151589753",
+   "url": "https://x.com/i/status/2127794947151589753",
+   "created_at": "2026-12-01T16:00:22.000Z",
+   "text": "December has arrived. Another year is drawing to a close, and Ukraine is still fighting. The world is preparing for Christmas while millions of Ukrainians are preparing for another winter of darkness, uncertainty, and exhaustion.\n\nAfter so many years of bloodshed, it is becoming https://t.co/GWg86aUwnn",
+   "likes": 4,
+   "reposts": 2,
+   "replies": 0,
+   "impressions": 405
+  },
+  {
+   "tweet_id": "2126730313338704340",
+   "url": "https://x.com/i/status/2126730313338704340",
+   "created_at": "2026-11-28T17:29:54.000Z",
+   "text": "@TeamYouTube @YouTube @nealmohan My educational history channel, Ink Story (https://t.co/t4wF2AcwWp), was falsely demonetized for “Generic or Repetitive Content,” and my appeal was rejected without naming a single video.\nEvery episode on my channel is built from scratch through a https://t.co/BiVXHJyIee",
+   "likes": 1,
+   "reposts": 1,
+   "replies": 3,
+   "impressions": 201
+  },
+  {
+   "tweet_id": "2126725301212172488",
+   "url": "https://x.com/i/status/2126725301212172488",
+   "created_at": "2026-11-28T17:09:59.000Z",
+   "text": "@TeamYouTube @YouTube @nealmohan My educational history channel, Ink Story (https://t.co/t4wF2AbZ6R), was falsely demonetized for “Generic or Repetitive Content,” and my appeal was rejected without naming a single video.\nEvery episode on my channel is built from scratch through a https://t.co/Mpqkuwe3Xz",
+   "likes": 2,
+   "reposts": 0,
+   "replies": 1,
+   "impressions": 33
+  },
+  {
+   "tweet_id": "2125808522462216429",
+   "url": "https://x.com/i/status/2125808522462216429",
+   "created_at": "2026-11-26T04:27:02.000Z",
+   "text": "In 1947, the British Empire gave one man 5 weeks to divide a subcontinent.\n​He had never been to India.\nHe had never drawn a border.\nHe wasn’t even a geographer.\n​Yet with a few strokes of a pencil, he triggered the largest mass migration in human history.\n​Here is the absurd, https://t.co/uJHXKXfCBc",
    "likes": 2,
    "reposts": 0,
    "replies": 0,
-   "impressions": 30
+   "impressions": 212
   },
   {
-   "tweet_id": "2127151837405118523",
-   "url": "https://x.com/i/status/2127151837405118523",
-   "created_at": "2026-11-29T21:24:53.000Z",
-   "text": "Ottoman Turkish couples in 1453 Anatolia be like #history #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes Pacifikaaner Islander scholar https://t.co/f04fspllTQ",
-   "likes": 1,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 22
-  },
-  {
-   "tweet_id": "2127112498197487732",
-   "url": "https://x.com/i/status/2127112498197487732",
-   "created_at": "2026-11-29T18:48:34.000Z",
-   "text": "Some places the u.s government once proposed to resettle African Americans #history #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes Pacifikaaner Islander scholar https://t.co/Aj5f4jVMLs",
-   "likes": 1,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 24
-  },
-  {
-   "tweet_id": "2125217824688021779",
-   "url": "https://x.com/i/status/2125217824688021779",
-   "created_at": "2026-11-24T13:19:48.000Z",
-   "text": "Rewinding Europe: A captivating visual journey tracing how national borders evolved through centuries of shifting empires and history. 🌍📜 #Europe #History #Geography #Cartography #Map https://t.co/QKxJO5qiHi",
+   "tweet_id": "2127462669628187079",
+   "url": "https://x.com/i/status/2127462669628187079",
+   "created_at": "2026-11-30T18:00:01.000Z",
+   "text": "Assyria stood through the Bronze Age collapse.\n\nThe Middle Assyrian Empire began when Ashur-uballit I came to the throne around 1363 BC. He led the city-state of Assur out from under the kingdom of Mitanni and into the ranks of the great powers of the Near East.\n\nUnder https://t.co/1PzR98yT3U",
    "likes": 0,
    "reposts": 0,
    "replies": 0,
-   "impressions": 64
-  },
-  {
-   "tweet_id": "2125252381143453779",
-   "url": "https://x.com/i/status/2125252381143453779",
-   "created_at": "2026-11-24T15:37:07.000Z",
-   "text": "Countries where the term “Muslim” was considered an ethnicity rather than just a religion #history #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes https://t.co/P1VgS37hfc",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 51
-  },
-  {
-   "tweet_id": "2126435222212505764",
-   "url": "https://x.com/i/status/2126435222212505764",
-   "created_at": "2026-11-27T21:57:18.000Z",
-   "text": "various definitions of the americas #history #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes Pacifikaaner Islander scholar https://t.co/IdaBffLd1H",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 45
-  },
-  {
-   "tweet_id": "2126330878691541219",
-   "url": "https://x.com/i/status/2126330878691541219",
-   "created_at": "2026-11-27T15:02:41.000Z",
-   "text": "Some political figures who were liked by both the left wing and right wing in their country #history #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes Pacifikaaner Islander scholar https://t.co/RHwzGRzVHl",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 26
-  },
-  {
-   "tweet_id": "2126013383547965943",
-   "url": "https://x.com/i/status/2126013383547965943",
-   "created_at": "2026-11-26T18:01:04.000Z",
-   "text": "Some countries where Persian used to be spoken #history #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes https://t.co/jOiiWdJBYA",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 32
-  },
-  {
-   "tweet_id": "2126222726197100954",
-   "url": "https://x.com/i/status/2126222726197100954",
-   "created_at": "2026-11-27T07:52:55.000Z",
-   "text": "It’s pity and sad, the world ignore the ancient history of Russia, because that’s the principle key\n\nThat feeling—that ignoring deep historical roots makes it impossible to understand or resolve a conflict—is shared by many historians, diplomats, and people across the region.",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 39
-  },
-  {
-   "tweet_id": "2126779192348127246",
-   "url": "https://x.com/i/status/2126779192348127246",
-   "created_at": "2026-11-28T20:44:07.000Z",
-   "text": "Origin of the abrahamic religions according to Wolfenstein video game lore #history  #geography #map #maps #mapper #mapping #mapping #cartography #fact #facts #interesting #facts #interesting #fyp #meme #memes #dankmemes #dailymemes Pacifikaaner Islander scholar https://t.co/QtCrVQSGCT",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 42
+   "impressions": 27
   }
  ]
 }
