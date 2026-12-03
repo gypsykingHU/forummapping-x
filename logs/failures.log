@@ -1,10 +1,3 @@
-
-=== 2026-11-20T12:37:28Z  run 1155  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
-state: FT-0239 recorded on main (attempt 1)
-posted fact [FT-0239]: Madagascar split from mainland Africa roughly 160 million years ago. I
 done: 1 fact(s) posted
 
 === 2026-11-20T15:37:34Z  run 1156  status=success
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0207 recorded on main (attempt 1)
 posted fact [FT-0207]: At least part of the Bible has been translated into over 3,500 languag
+done: 1 fact(s) posted
+
+=== 2026-12-03T12:37:38Z  run 1207  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0086 recorded on main (attempt 1)
+posted fact [FT-0086]: The Atlantic Ocean widens by roughly 2-3 cm every year — about the spe
 done: 1 fact(s) posted
 
