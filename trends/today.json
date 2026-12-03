@@ -1,25 +1,14 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "topics": [
   {
-   "topic": "west",
+   "topic": "1989",
    "tweet_id": "2127163705058095251",
    "likes": 16,
    "text": "Look at Europe on this 1989 map. Some of these borders survived long enough to appear in our parents' school atlases, then disappeared within a few years.\n\nTher",
    "maps": [
-    "FM-0006",
     "FM-0338",
     "FM-0305"
-   ]
-  },
-  {
-   "topic": "empire",
-   "tweet_id": "2126013018031194115",
-   "likes": 18,
-   "text": "The economic divide of the Austro-Hungarian Empire in 1910, just before the Great War\n\nWhile Vienna and Bohemia were industrial powerhouses rivaling Western Eur",
-   "maps": [
-    "FM-0013",
-    "FM-0087"
    ]
   }
  ]

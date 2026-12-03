@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T04:13:54+00:00",
+ "fetched_at": "2026-12-03T04:13:45+00:00",
  "query": "(map OR maps) (history OR historical OR empire OR borders OR century OR kingdom OR war) has:images is:verified lang:en -is:retweet -is:reply -is:quote -from:forummapping -#mapper -#mapping -#fyp -#memes -#dankmemes",
  "approx_cost_usd": 0.05,
  "items": [
@@ -10,18 +10,8 @@
    "text": "📗📌KURDISH DYNASTIES, KINGDOMS AND EMPIRES THROUGHOUT HISTORY\n\n1. ANCIENT PEOPLES, KINGDOMS AND CIVILIZATIONS OF MESOPOTAMIA AND THE ZAGROS\n\n1. The Medes (7th–6th centuries BCE; approximately 678–550 BCE)\n\nThe Medes established a powerful empire across western Iran and the https://t.co/bZ99oZr2gY",
    "likes": 51,
    "reposts": 15,
-   "replies": 5,
-   "impressions": 3535
-  },
-  {
-   "tweet_id": "2125515130574188970",
-   "url": "https://x.com/i/status/2125515130574188970",
-   "created_at": "2026-11-25T09:01:11.000Z",
-   "text": "Declassified 1970 Khmer Empire Map Created By The CIA\n\nThis 1970 CIA-produced map of the Khmer Empire is a historical-political map showing the territorial reach of the medieval Khmer state centered in present-day Cambodia. It compares two different periods of Khmer influence:\n\n- https://t.co/ng5BzNVqHN",
-   "likes": 23,
-   "reposts": 10,
-   "replies": 2,
-   "impressions": 5688
+   "replies": 6,
+   "impressions": 3772
   },
   {
    "tweet_id": "2127462986734350775",
@@ -31,7 +21,7 @@
    "likes": 35,
    "reposts": 4,
    "replies": 17,
-   "impressions": 12179
+   "impressions": 12341
   },
   {
    "tweet_id": "2127163705058095251",
@@ -41,7 +31,7 @@
    "likes": 16,
    "reposts": 3,
    "replies": 4,
-   "impressions": 19916
+   "impressions": 20044
   },
   {
    "tweet_id": "2126013018031194115",
@@ -51,7 +41,7 @@
    "likes": 18,
    "reposts": 1,
    "replies": 0,
-   "impressions": 1298
+   "impressions": 1309
   },
   {
    "tweet_id": "2127794947151589753",
@@ -61,7 +51,7 @@
    "likes": 4,
    "reposts": 2,
    "replies": 0,
-   "impressions": 405
+   "impressions": 475
   },
   {
    "tweet_id": "2126730313338704340",
@@ -71,7 +61,7 @@
    "likes": 1,
    "reposts": 1,
    "replies": 3,
-   "impressions": 201
+   "impressions": 277
   },
   {
    "tweet_id": "2126725301212172488",
@@ -91,7 +81,17 @@
    "likes": 2,
    "reposts": 0,
    "replies": 0,
-   "impressions": 212
+   "impressions": 216
+  },
+  {
+   "tweet_id": "2128230313725723053",
+   "url": "https://x.com/i/status/2128230313725723053",
+   "created_at": "2026-12-02T20:50:22.000Z",
+   "text": "📘The impossible integration, Swedish imperialism and European chaos📘\n\nJosé Goulão\n\nThe ‘European integration’ project, unviable from the outset, appears to be carrying within it yet another incarnation of Europe’s deeply entrenched, militaristic chaos.\n\nIf there is one thing https://t.co/RaRlqSU0MH",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "impressions": 139
   },
   {
    "tweet_id": "2127462669628187079",
@@ -101,7 +101,7 @@
    "likes": 0,
    "reposts": 0,
    "replies": 0,
-   "impressions": 27
+   "impressions": 32
   }
  ]
 }
