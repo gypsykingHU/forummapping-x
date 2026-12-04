@@ -1,10 +1,3 @@
-state: FT-0240 recorded on main (attempt 1)
-posted fact [FT-0240]: Borneo is split between three countries — Indonesia, Malaysia and Brun
-done: 1 fact(s) posted
-
-=== 2026-11-21T09:37:32Z  run 1158  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
 state: FT-0481 recorded on main (attempt 1)
 posted fact [FT-0481]: Tristan da Cunha, a British island in the South Atlantic, is often cal
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0193 recorded on main (attempt 1)
 posted fact [FT-0193]: Most countries now have more mobile phone subscriptions than people, p
+done: 1 fact(s) posted
+
+=== 2026-12-04T09:37:35Z  run 1210  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0194 recorded on main (attempt 1)
+posted fact [FT-0194]: Global life expectancy is now about 73 years. In 1900 it was roughly 3
 done: 1 fact(s) posted
 
