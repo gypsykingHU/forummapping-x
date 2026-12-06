@@ -1,10 +1,3 @@
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
-state: FT-0340 recorded on main (attempt 1)
-posted fact [FT-0340]: An estimated one million Poles are thought to live and work in the UK 
-done: 1 fact(s) posted
-
 === 2026-11-23T15:37:35Z  run 1168  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0468 recorded on main (attempt 1)
 posted fact [FT-0468]: Sealand, a WWII anti-aircraft platform off the English coast, has been
+done: 1 fact(s) posted
+
+=== 2026-12-06T21:37:31Z  run 1221  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0157 recorded on main (attempt 1)
+posted fact [FT-0157]: The Code of Hammurabi (~1750 BC) is one of the oldest surviving law co
 done: 1 fact(s) posted
 
