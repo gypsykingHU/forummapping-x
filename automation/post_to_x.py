@@ -132,6 +132,26 @@ def is_owid(r):
     return r["filename"].startswith("owid-") or "OWID" in (r["notes"] or "")
 
 
+# TIRED REPEATS (Milan's analysis, 2026-12-08): original maps on their 2nd/3rd posting fell
+# from ~1,920 to ~1,432 median impressions. A map whose latest measured post (state/post_perf.csv,
+# 48-72h after posting) got fewer than WEAK_IMPRESSIONS rests WEAK_REST_DAYS instead of
+# COOLDOWN_DAYS before it may come back. Never empties the pool on its own.
+WEAK_IMPRESSIONS = 1000
+WEAK_REST_DAYS = 120
+
+
+def _weak_maps():
+    path = os.path.join(REPO, "state", "post_perf.csv")
+    latest = {}
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("type") == "map" and r.get("ref_id"):
+                    if r["created_at"] >= latest.get(r["ref_id"], ("", 0))[0]:
+                        latest[r["ref_id"]] = (r["created_at"], int(r["impressions"] or 0))
+    return {mid for mid, (_, imp) in latest.items() if imp < WEAK_IMPRESSIONS}
+
+
 def _pick_within_group(pool_rows):
     """The original whole-library algorithm, scoped to one group (original or
     OWID). Least-posted first within the group; within that tier, whatever has
@@ -148,6 +168,13 @@ def _pick_within_group(pool_rows):
     cutoff = (datetime.datetime.now(datetime.timezone.utc)
               - datetime.timedelta(days=COOLDOWN_DAYS)).isoformat()
     eligible = [r for r in tier if last_posted(r) < cutoff or not r["last_posted"]]
+    weak = _weak_maps()
+    if weak and eligible:
+        weak_cut = (datetime.datetime.now(datetime.timezone.utc)
+                    - datetime.timedelta(days=WEAK_REST_DAYS)).isoformat()
+        rested = [r for r in eligible if r.get("map_id") not in weak or last_posted(r) < weak_cut]
+        if rested:
+            eligible = rested
     if not eligible:
         floor = (datetime.datetime.now(datetime.timezone.utc)
                  - datetime.timedelta(days=HARD_MIN_DAYS)).isoformat()
@@ -345,7 +372,10 @@ def pick_row(rows):
                         key=lambda r: r["last_posted"], reverse=True)[:FRESH_WINDOW]
         used = sum(1 for r in recent if _fresh_lane_post(r))
         if used < FRESH_MAX_IN_WINDOW or not rest:
-            return min(fresh, key=lambda r: r["map_id"])
+            # history topics first (analysis 2026-12-08: new empire/war maps ~1,500-3,500 median,
+            # new demographic/economy maps ~470-590), oldest ingest first within each
+            hist = {"Empires & borders", "Wars & conflicts", "Royal houses", "Religion & culture"}
+            return min(fresh, key=lambda r: (r.get("category") not in hist, r["map_id"]))
         # cap reached: this slot belongs to the old library. Take the unposted
         # new maps out of the pools, or the least-posted tier (times_posted=0)
         # would hand them the slot anyway.
