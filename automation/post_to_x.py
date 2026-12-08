@@ -421,6 +421,20 @@ def upload_media(session, path):
     return d.get("data", d).get("id") or d.get("media_id_string")
 
 
+# SHORT CAPTIONS (Milan, 2026-12-08): a map post's text is just a short title of what the map
+# shows -- no data, no description, no source. The title column already is that; a few long
+# titles are shortened in caption_overrides.csv (map_id,caption). The long 'caption' column is
+# kept for matching/Instagram but never posted on X any more.
+def short_caption(row):
+    path = os.path.join(REPO, "caption_overrides.csv")
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r["map_id"] == row.get("map_id") and r["caption"].strip():
+                    return r["caption"].strip()
+    return (row.get("title") or "").strip() or row["caption"].strip()
+
+
 def post_one(session, rows, fieldnames):
     """Reserve the map's ID first, then post.
 
@@ -437,7 +451,7 @@ def post_one(session, rows, fieldnames):
               f"Add maps rather than repeat.")
         return False
     img = os.path.join(POSTS_DIR, row["filename"])
-    text = trim(row["caption"])
+    text = trim(short_caption(row))
     mid = row.get("map_id") or row["filename"]
 
     if "--dry-run" in sys.argv:
