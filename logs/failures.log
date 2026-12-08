@@ -1,10 +1,3 @@
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
-state: FT-0444 recorded on main (attempt 1)
-posted fact [FT-0444]: When Alfred Wegener proposed continental drift in 1912, pointing to th
-done: 1 fact(s) posted
-
 === 2026-11-25T12:37:34Z  run 1175  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0370 recorded on main (attempt 1)
 posted fact [FT-0370]: Landlocked countries trade less on average than coastal ones, a persis
+done: 1 fact(s) posted
+
+=== 2026-12-08T21:37:39Z  run 1229  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0305 recorded on main (attempt 1)
+posted fact [FT-0305]: The Voynich Manuscript, carbon-dated to the early 1400s, remains undec
 done: 1 fact(s) posted
 
