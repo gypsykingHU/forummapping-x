@@ -1,10 +1,3 @@
-=== 2026-11-27T09:37:32Z  run 1182  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
-state: FT-0161 recorded on main (attempt 1)
-posted fact [FT-0161]: Britain and its colonies skipped 11 days in 1752 when switching calend
-done: 1 fact(s) posted
 
 === 2026-11-27T12:37:32Z  run 1183  status=success
 facts: read 1106 rows from origin/main (authoritative)
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0327 recorded on main (attempt 1)
 posted fact [FT-0327]: India receives more remittance income from its diaspora abroad than an
+done: 1 fact(s) posted
+
+=== 2026-12-11T09:37:38Z  run 1238  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0360 recorded on main (attempt 1)
+posted fact [FT-0360]: Roughly half the world lives on a daily income smaller than the price 
 done: 1 fact(s) posted
 
