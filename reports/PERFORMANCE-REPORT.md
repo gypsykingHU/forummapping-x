@@ -1,5 +1,5 @@
 # Performance report: our own posts (last 30 days)
-_Generated 2026-12-10. Each post measured once at 48-72h old. Baselines from the Nov 7 analysis: historical map ~1,600, Claude data map ~450, fact ~410, thread opener ~890._
+_Generated 2026-12-11. Each post measured once at 48-72h old. Baselines from the Nov 7 analysis: historical map ~1,600, Claude data map ~450, fact ~410, thread opener ~890._
 
 ## By content type
 
@@ -108,7 +108,7 @@ _Generated 2026-12-10. Each post measured once at 48-72h old. Baselines from the
 ## Followers
 
 Now 12449 followers.
-- 7-day change: +26
+- 7-day change: +14
 
 | Date | Follower change | Best post that day |
 |---|---|---|
