@@ -1,10 +1,3 @@
-state: FT-0410 recorded on main (attempt 1)
-posted fact [FT-0410]: Vatican City citizenship is tied to holding a qualifying job or office
-done: 1 fact(s) posted
-
-=== 2026-11-28T09:37:30Z  run 1186  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 LOW STOCK: 100% of the bank has been used (threshold 90%) -- the daily intake/content-writer task should write new facts.
 state: FT-0226 recorded on main (attempt 1)
 posted fact [FT-0226]: The Ottoman Empire had a state department of tulips — the flower that 
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0427 recorded on main (attempt 1)
 posted fact [FT-0427]: Only sparkling wine from France's Champagne region can legally be call
+done: 1 fact(s) posted
+
+=== 2026-12-12T09:37:42Z  run 1242  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0451 recorded on main (attempt 1)
+posted fact [FT-0451]: Maltese is the only Semitic language written in the Latin alphabet and
 done: 1 fact(s) posted
 
