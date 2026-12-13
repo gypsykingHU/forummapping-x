@@ -1,11 +1,4 @@
 
-=== 2026-11-29T15:37:33Z  run 1192  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0187 recorded on main (attempt 1)
-posted fact [FT-0187]: Global literacy has passed 87% — but in parts of the Sahel, fewer than
-done: 1 fact(s) posted
-
 === 2026-11-29T21:37:35Z  run 1193  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0036 recorded on main (attempt 1)
 posted fact [FT-0036]: More than a third of humanity lives in just two countries: India and C
+done: 1 fact(s) posted
+
+=== 2026-12-13T21:37:35Z  run 1249  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0279 recorded on main (attempt 1)
+posted fact [FT-0279]: Somaliland has run its own government, currency and passports since 19
 done: 1 fact(s) posted
 
