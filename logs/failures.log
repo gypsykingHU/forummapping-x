@@ -1,11 +1,4 @@
 
-=== 2026-11-30T12:37:38Z  run 1195  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0198 recorded on main (attempt 1)
-posted fact [FT-0198]: Malaria still kills hundreds of thousands of people a year — and the d
-done: 1 fact(s) posted
-
 === 2026-11-30T15:37:38Z  run 1196  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0302 recorded on main (attempt 1)
 posted fact [FT-0302]: In 1325, two Italian city-states, Bologna and Modena, went to war part
+done: 1 fact(s) posted
+
+=== 2026-12-14T15:37:40Z  run 1252  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0328 recorded on main (attempt 1)
+posted fact [FT-0328]: An estimated 1 in 10 Filipinos works overseas, and the money they send
 done: 1 fact(s) posted
 
