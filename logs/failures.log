@@ -1,11 +1,4 @@
 
-=== 2026-11-29T21:37:35Z  run 1193  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0472 recorded on main (attempt 1)
-posted fact [FT-0472]: Cyprus still hosts sovereign British military bases, Akrotiri and Dhek
-done: 1 fact(s) posted
-
 === 2026-11-30T09:37:35Z  run 1194  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0279 recorded on main (attempt 1)
 posted fact [FT-0279]: Somaliland has run its own government, currency and passports since 19
+done: 1 fact(s) posted
+
+=== 2026-12-14T09:37:31Z  run 1250  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0113 recorded on main (attempt 1)
+posted fact [FT-0113]: Rome and Carthage formally ended the Third Punic War in 1985 — when th
 done: 1 fact(s) posted
 
