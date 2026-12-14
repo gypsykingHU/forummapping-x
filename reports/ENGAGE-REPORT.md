@@ -1,5 +1,5 @@
 # Engage report: what the community engages with (last 30 days)
-_Generated 2026-12-13 from 44 viral posts seen by the daily engage search._
+_Generated 2026-12-14 from 45 viral posts seen by the daily engage search._
 
 ## By topic
 
@@ -8,12 +8,12 @@ _Generated 2026-12-13 from 44 viral posts seen by the daily engage search._
 | Wars & conflicts | 1 | 18 | 1 | 1298 |
 | Economy & society | 2 | 9 | 1 | 696 |
 | Empires & borders | 18 | 2 | 0 | 144 |
-| Demographics & language | 4 | 1 | 0 | 131 |
+| Demographics & language | 5 | 1 | 0 | 212 |
+| Ancient & medieval | 9 | 1 | 0 | 95 |
 | Modern politics | 3 | 1 | 0 | 22 |
 | Other | 11 | 0 | 0 | 53 |
-| Religion & culture | 5 | 0 | 0 | 42 |
-| Geography & nature | 22 | 0 | 0 | 31 |
-| Ancient & medieval | 8 | 0 | 0 | 67 |
+| Religion & culture | 6 | 0 | 0 | 46 |
+| Geography & nature | 23 | 0 | 0 | 31 |
 | Royal houses | 1 | 0 | 0 | 27 |
 
 ## By format
@@ -21,18 +21,18 @@ _Generated 2026-12-13 from 44 viral posts seen by the daily engage search._
 | Group | Posts | Median likes | Median reposts | Median impressions |
 |---|---|---|---|---|
 | asks a question | 1 | 38 | 2 | 2208 |
-| has numbers/% | 11 | 6 | 1 | 1298 |
 | has a year | 8 | 4 | 0 | 788 |
-| no hashtags | 22 | 3 | 1 | 308 |
+| has numbers/% | 12 | 4 | 0 | 788 |
+| no hashtags | 23 | 2 | 1 | 277 |
 | external link | 3 | 2 | 1 | 201 |
-| image/video attached | 42 | 0 | 0 | 49 |
-| no question | 43 | 0 | 0 | 46 |
-| no year | 36 | 0 | 0 | 43 |
+| image/video attached | 43 | 0 | 0 | 51 |
+| no question | 44 | 0 | 0 | 47 |
+| no year | 37 | 0 | 0 | 45 |
 | no numbers | 33 | 0 | 0 | 39 |
-| no external link | 41 | 0 | 0 | 46 |
+| no external link | 42 | 0 | 0 | 47 |
 | hashtags | 22 | 0 | 0 | 32 |
 | medium (100-200) | 3 | 0 | 0 | 48 |
-| long (>200) | 41 | 0 | 0 | 45 |
+| long (>200) | 42 | 0 | 0 | 48 |
 | text only | 2 | 0 | 0 | 37 |
 
 ## By posting time (when the viral post was created)
@@ -43,7 +43,7 @@ _Generated 2026-12-13 from 44 viral posts seen by the daily engage search._
 | 00-02h Brussels | 5 | 2 | 0 | 59 |
 | 03-05h Brussels | 1 | 2 | 0 | 212 |
 | 18-20h Brussels | 11 | 1 | 0 | 32 |
-| 12-14h Brussels | 5 | 0 | 0 | 64 |
+| 12-14h Brussels | 6 | 0 | 0 | 170 |
 | 15-17h Brussels | 8 | 0 | 0 | 41 |
 | 21-23h Brussels | 9 | 0 | 0 | 45 |
 | 06-08h Brussels | 3 | 0 | 0 | 39 |
@@ -63,7 +63,7 @@ _Generated 2026-12-13 from 44 viral posts seen by the daily engage search._
 
 ## Signals for our content (automatic, check sample sizes)
 
-- Strongest topics right now: Empires & borders (median 2 likes), Demographics & language (median 1 likes), Modern politics (median 1 likes). Prefer these themes for threads, captions and engage targets.
+- Strongest topics right now: Empires & borders (median 2 likes), Demographics & language (median 1 likes), Ancient & medieval (median 1 likes). Prefer these themes for threads, captions and engage targets.
 
 ## How our replies did (measured 2-7 days after posting)
 

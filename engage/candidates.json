@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T04:13:30+00:00",
+ "fetched_at": "2026-12-14T04:13:33+00:00",
  "query": "(map OR maps) (history OR historical OR empire OR borders OR century OR kingdom OR war) has:images is:verified lang:en -is:retweet -is:reply -is:quote -from:forummapping -#mapper -#mapping -#fyp -#memes -#dankmemes",
  "approx_cost_usd": 0.05,
  "items": [
@@ -10,18 +10,18 @@
    "text": "A little history lesson for those who keep denying Palestine's historical existence.\n\nThis Roman imperial map documents the provinces of Palaestina, Palaestina II, and Palaestina III Salutaris.\n\nThree historical references. One geographical name. All recorded in the https://t.co/jZMHFwD1bN",
    "likes": 250,
    "reposts": 109,
-   "replies": 374,
-   "impressions": 34586
+   "replies": 373,
+   "impressions": 34655
   },
   {
    "tweet_id": "2130278124298641639",
    "url": "https://x.com/i/status/2130278124298641639",
    "created_at": "2026-12-08T12:27:38.000Z",
    "text": "🌐 Explore fascinating websites that will expand your knowledge and change the way you see the world!\n\n..🔷..SEE HISTORY IN CONTEXT\n1.) https://t.co/dr4E04MtUc — Explore world history on a map\n2.) https://t.co/a5Pp7tLXNp — Watch borders and civilizations change\n3.) https://t.co/eCllEEXvU5",
-   "likes": 108,
-   "reposts": 54,
+   "likes": 106,
+   "reposts": 52,
    "replies": 10,
-   "impressions": 3032
+   "impressions": 3085
   },
   {
    "tweet_id": "2129858858357006758",
@@ -31,7 +31,7 @@
    "likes": 38,
    "reposts": 2,
    "replies": 4,
-   "impressions": 2208
+   "impressions": 2234
   },
   {
    "tweet_id": "2131008534670184919",
@@ -41,17 +41,17 @@
    "likes": 18,
    "reposts": 2,
    "replies": 1,
-   "impressions": 875
+   "impressions": 895
   },
   {
    "tweet_id": "2131902220488552711",
    "url": "https://x.com/i/status/2131902220488552711",
    "created_at": "2026-12-13T00:01:12.000Z",
    "text": "Declassified 1999 Afghanistan Map By The CIA\n\nThis 1999 map of Afghanistan is striking because it visually explains why the country has historically been so difficult to conquer, govern, or unify.\n\nUnlike many political maps, this one emphasizes terrain, mountain systems, passes, https://t.co/tpAFWd4m3L",
-   "likes": 6,
+   "likes": 10,
    "reposts": 0,
    "replies": 0,
-   "impressions": 3132
+   "impressions": 6640
   },
   {
    "tweet_id": "2130028608626299023",
@@ -61,7 +61,7 @@
    "likes": 3,
    "reposts": 0,
    "replies": 0,
-   "impressions": 278
+   "impressions": 291
   },
   {
    "tweet_id": "2130697204633682004",
@@ -71,7 +71,7 @@
    "likes": 0,
    "reposts": 1,
    "replies": 0,
-   "impressions": 95
+   "impressions": 99
   },
   {
    "tweet_id": "2130448582998196687",
@@ -84,6 +84,16 @@
    "impressions": 76
   },
   {
+   "tweet_id": "2132087423903354914",
+   "url": "https://x.com/i/status/2132087423903354914",
+   "created_at": "2026-12-13T12:17:08.000Z",
+   "text": "🏛️ The History of Ancient Babylon in 100 Points\n\n🌾 ORIGINS\n\n𝟏. Babylon stood on the Euphrates River, about 85 km south of modern Baghdad, Iraq 🇮🇶.\n\n𝟐. The city's name is usually explained as Akkadian \"Bab-ili\", meaning \"Gate of the God\".\n\n𝟑. Babylon first appears in texts https://t.co/GPFV2q2i1B",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 1,
+   "impressions": 277
+  },
+  {
    "tweet_id": "2131725385628815821",
    "url": "https://x.com/i/status/2131725385628815821",
    "created_at": "2026-12-12T12:18:32.000Z",
@@ -91,17 +101,7 @@
    "likes": 0,
    "reposts": 0,
    "replies": 0,
-   "impressions": 22
-  },
-  {
-   "tweet_id": "2131088102168920574",
-   "url": "https://x.com/i/status/2131088102168920574",
-   "created_at": "2026-12-10T18:06:11.000Z",
-   "text": "The Daydream of Empire\n\nThere is something deeply human about staring at a map and immediately thinking about control. This meme captures that impulse with brutal honesty: a winding river, scattered terrain, red markers that could mean settlements or resources or simply \"mine,\" https://t.co/DPpnK6dhyb",
-   "likes": 0,
-   "reposts": 0,
-   "replies": 0,
-   "impressions": 1
+   "impressions": 28
   }
  ]
 }
