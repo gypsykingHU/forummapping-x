@@ -1,11 +1,4 @@
 
-=== 2026-11-30T21:37:38Z  run 1197  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0323 recorded on main (attempt 1)
-posted fact [FT-0323]: Tokyo's greater metropolitan area holds an estimated 37 million people
-done: 1 fact(s) posted
-
 === 2026-12-01T09:37:44Z  run 1198  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0299 recorded on main (attempt 1)
 posted fact [FT-0299]: Britain and the United States nearly went to war in 1859 over a border
+done: 1 fact(s) posted
+
+=== 2026-12-15T09:37:35Z  run 1254  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0400 recorded on main (attempt 1)
+posted fact [FT-0400]: Nearly the entire population of Northern Europe is online, while parts
 done: 1 fact(s) posted
 
