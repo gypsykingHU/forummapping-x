@@ -1,11 +1,4 @@
 
-=== 2026-12-01T09:37:44Z  run 1198  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0003 recorded on main (attempt 1)
-posted fact [FT-0003]: More than half of the Netherlands sits less than 1 metre above sea lev
-done: 1 fact(s) posted
-
 === 2026-12-01T12:37:37Z  run 1199  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0400 recorded on main (attempt 1)
 posted fact [FT-0400]: Nearly the entire population of Northern Europe is online, while parts
+done: 1 fact(s) posted
+
+=== 2026-12-15T12:37:32Z  run 1255  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0002 recorded on main (attempt 1)
+posted fact [FT-0002]: The Mongol Empire covered ~23 million km² at its peak — the largest co
 done: 1 fact(s) posted
 
