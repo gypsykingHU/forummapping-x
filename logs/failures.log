@@ -1,11 +1,4 @@
 
-=== 2026-12-01T15:37:45Z  run 1200  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0491 recorded on main (attempt 1)
-posted fact [FT-0491]: North Korea's official calendar counts years from 1912, the birth year
-done: 1 fact(s) posted
-
 === 2026-12-01T21:37:38Z  run 1201  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0170 recorded on main (attempt 1)
 posted fact [FT-0170]: Ancient Egyptian workers on royal tombs staged the first recorded labo
+done: 1 fact(s) posted
+
+=== 2026-12-15T21:37:35Z  run 1257  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0498 recorded on main (attempt 1)
+posted fact [FT-0498]: Most curling stones in the world are cut from granite quarried on a si
 done: 1 fact(s) posted
 
