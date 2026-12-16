@@ -1,11 +1,4 @@
 
-=== 2026-12-02T15:37:40Z  run 1204  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0458 recorded on main (attempt 1)
-posted fact [FT-0458]: Alcohol" derives from Arabic "al-kuhl," a fine powder used as eyeliner
-done: 1 fact(s) posted
-
 === 2026-12-02T21:37:40Z  run 1205  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0309 recorded on main (attempt 1)
 posted fact [FT-0309]: Ming China's Zheng He commanded treasure fleets in the early 1400s wit
+done: 1 fact(s) posted
+
+=== 2026-12-16T21:37:54Z  run 1261  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0334 recorded on main (attempt 1)
+posted fact [FT-0334]: Karachi grew from under half a million people in 1947 to a metro area 
 done: 1 fact(s) posted
 
