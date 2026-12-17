@@ -1,11 +1,4 @@
 
-=== 2026-12-03T12:37:38Z  run 1207  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0086 recorded on main (attempt 1)
-posted fact [FT-0086]: The Atlantic Ocean widens by roughly 2-3 cm every year — about the spe
-done: 1 fact(s) posted
-
 === 2026-12-03T15:37:40Z  run 1208  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0210 recorded on main (attempt 1)
 posted fact [FT-0210]: Icelandic has changed so little in 800 years that modern Icelanders ca
+done: 1 fact(s) posted
+
+=== 2026-12-17T15:37:40Z  run 1264  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0493 recorded on main (attempt 1)
+posted fact [FT-0493]: In 1995, Kiribati shifted part of its territory's date line eastward s
 done: 1 fact(s) posted
 
