@@ -1,11 +1,4 @@
 
-=== 2026-12-03T09:37:36Z  run 1206  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0207 recorded on main (attempt 1)
-posted fact [FT-0207]: At least part of the Bible has been translated into over 3,500 languag
-done: 1 fact(s) posted
-
 === 2026-12-03T12:37:38Z  run 1207  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0465 recorded on main (attempt 1)
 posted fact [FT-0465]: Amok," as in "running amok," is a Malay word describing a sudden viole
+done: 1 fact(s) posted
+
+=== 2026-12-17T12:37:36Z  run 1263  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0210 recorded on main (attempt 1)
+posted fact [FT-0210]: Icelandic has changed so little in 800 years that modern Icelanders ca
 done: 1 fact(s) posted
 
