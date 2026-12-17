@@ -1,19 +1,19 @@
 # Engage report: what the community engages with (last 30 days)
-_Generated 2026-12-14 from 45 viral posts seen by the daily engage search._
+_Generated 2026-12-17 from 51 viral posts seen by the daily engage search._
 
 ## By topic
 
 | Group | Posts | Median likes | Median reposts | Median impressions |
 |---|---|---|---|---|
-| Wars & conflicts | 1 | 18 | 1 | 1298 |
+| Wars & conflicts | 2 | 10 | 1 | 692 |
 | Economy & society | 2 | 9 | 1 | 696 |
-| Empires & borders | 18 | 2 | 0 | 144 |
+| Empires & borders | 22 | 2 | 0 | 144 |
 | Demographics & language | 5 | 1 | 0 | 212 |
 | Ancient & medieval | 9 | 1 | 0 | 95 |
 | Modern politics | 3 | 1 | 0 | 22 |
 | Other | 11 | 0 | 0 | 53 |
 | Religion & culture | 6 | 0 | 0 | 46 |
-| Geography & nature | 23 | 0 | 0 | 31 |
+| Geography & nature | 26 | 0 | 0 | 32 |
 | Royal houses | 1 | 0 | 0 | 27 |
 
 ## By format
@@ -21,32 +21,32 @@ _Generated 2026-12-14 from 45 viral posts seen by the daily engage search._
 | Group | Posts | Median likes | Median reposts | Median impressions |
 |---|---|---|---|---|
 | asks a question | 1 | 38 | 2 | 2208 |
-| has a year | 8 | 4 | 0 | 788 |
-| has numbers/% | 12 | 4 | 0 | 788 |
-| no hashtags | 23 | 2 | 1 | 277 |
+| has a year | 11 | 3 | 0 | 278 |
+| has numbers/% | 17 | 3 | 0 | 278 |
+| no hashtags | 29 | 2 | 0 | 276 |
 | external link | 3 | 2 | 1 | 201 |
-| image/video attached | 43 | 0 | 0 | 51 |
-| no question | 44 | 0 | 0 | 47 |
-| no year | 37 | 0 | 0 | 45 |
-| no numbers | 33 | 0 | 0 | 39 |
-| no external link | 42 | 0 | 0 | 47 |
+| image/video attached | 49 | 0 | 0 | 53 |
+| no question | 50 | 0 | 0 | 49 |
+| no year | 40 | 0 | 0 | 47 |
+| no numbers | 34 | 0 | 0 | 40 |
+| no external link | 48 | 0 | 0 | 49 |
 | hashtags | 22 | 0 | 0 | 32 |
 | medium (100-200) | 3 | 0 | 0 | 48 |
-| long (>200) | 42 | 0 | 0 | 48 |
+| long (>200) | 48 | 0 | 0 | 52 |
 | text only | 2 | 0 | 0 | 37 |
 
 ## By posting time (when the viral post was created)
 
 | Group | Posts | Median likes | Median reposts | Median impressions |
 |---|---|---|---|---|
-| 09-11h Brussels | 2 | 30 | 6 | 3948 |
+| 09-11h Brussels | 3 | 23 | 2 | 2208 |
 | 00-02h Brussels | 5 | 2 | 0 | 59 |
 | 03-05h Brussels | 1 | 2 | 0 | 212 |
-| 18-20h Brussels | 11 | 1 | 0 | 32 |
 | 12-14h Brussels | 6 | 0 | 0 | 170 |
-| 15-17h Brussels | 8 | 0 | 0 | 41 |
-| 21-23h Brussels | 9 | 0 | 0 | 45 |
-| 06-08h Brussels | 3 | 0 | 0 | 39 |
+| 15-17h Brussels | 9 | 0 | 0 | 46 |
+| 21-23h Brussels | 10 | 0 | 0 | 49 |
+| 18-20h Brussels | 12 | 0 | 0 | 29 |
+| 06-08h Brussels | 5 | 0 | 0 | 276 |
 
 ## Top 10 posts by likes
 
@@ -55,11 +55,11 @@ _Generated 2026-12-14 from 45 viral posts seen by the daily engage search._
 - 51 likes, 15 reposts [Empires & borders, Ancient & medieval] (media) https://x.com/i/status/2127164965362524163 -- 📗📌KURDISH DYNASTIES, KINGDOMS AND EMPIRES THROUGHOUT HISTORY 1. ANCIENT PEOPLES, KINGDOMS AND CIVILIZATIONS OF MESOPOTAMIA AND THE ZAGROS 1.
 - 38 likes, 2 reposts [Other] (media) https://x.com/i/status/2129858858357006758 -- Most history channels tell you what happened. Geo History shows you WHY it happened. Look at this channel: 1.04M subscribers. Just 136 video
 - 35 likes, 4 reposts [Empires & borders, Geography & nature, Ancient & medieval] (media) https://x.com/i/status/2127462986734350775 -- A "Greater Israel" Map From Wikimedia. The “Greater Israel” narrative is a modern conspiracy theory that falsely claims Israel seeks to expa
+- 29 likes, 4 reposts [Geography & nature] (media) https://x.com/i/status/2133202543241052514 -- Texas used to claim a piece of Wyoming. That long extension on maps of the Republic of Texas surprises people because it looks nothing like 
 - 23 likes, 10 reposts [Empires & borders, Ancient & medieval] (media) https://x.com/i/status/2125515130574188970 -- Declassified 1970 Khmer Empire Map Created By The CIA This 1970 CIA-produced map of the Khmer Empire is a historical-political map showing t
 - 18 likes, 1 reposts [Empires & borders, Wars & conflicts, Economy & society] (media) https://x.com/i/status/2126013018031194115 -- The economic divide of the Austro-Hungarian Empire in 1910, just before the Great War While Vienna and Bohemia were industrial powerhouses r
 - 18 likes, 2 reposts [Geography & nature] (media) https://x.com/i/status/2131008534670184919 -- Thinking Zone. Thursday afternoon in my little Black Sea village. I am drinking my coffee and thinking about a rather unusual pair of maps i
 - 16 likes, 3 reposts [Empires & borders] (media) https://x.com/i/status/2127163705058095251 -- Look at Europe on this 1989 map. Some of these borders survived long enough to appear in our parents' school atlases, then disappeared withi
-- 6 likes, 0 reposts [Geography & nature] (media) https://x.com/i/status/2131902220488552711 -- Declassified 1999 Afghanistan Map By The CIA This 1999 map of Afghanistan is striking because it visually explains why the country has histo
 
 ## Signals for our content (automatic, check sample sizes)
 
