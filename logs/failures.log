@@ -1,11 +1,4 @@
 
-=== 2026-12-03T15:37:40Z  run 1208  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0367 recorded on main (attempt 1)
-posted fact [FT-0367]: The Strait of Malacca is estimated to carry roughly a quarter of the w
-done: 1 fact(s) posted
-
 === 2026-12-03T21:37:49Z  run 1209  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0493 recorded on main (attempt 1)
 posted fact [FT-0493]: In 1995, Kiribati shifted part of its territory's date line eastward s
+done: 1 fact(s) posted
+
+=== 2026-12-17T21:37:39Z  run 1265  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0149 recorded on main (attempt 1)
+posted fact [FT-0149]: The Apollo 11 guidance computer had less processing power than a moder
 done: 1 fact(s) posted
 
