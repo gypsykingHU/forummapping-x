@@ -1,11 +1,4 @@
 
-=== 2026-12-04T09:37:35Z  run 1210  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0194 recorded on main (attempt 1)
-posted fact [FT-0194]: Global life expectancy is now about 73 years. In 1900 it was roughly 3
-done: 1 fact(s) posted
-
 === 2026-12-04T12:37:36Z  run 1211  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0275 recorded on main (attempt 1)
 posted fact [FT-0275]: Britain's 99-year lease on Hong Kong's New Territories, signed in 1898
+done: 1 fact(s) posted
+
+=== 2026-12-18T12:37:40Z  run 1267  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0296 recorded on main (attempt 1)
+posted fact [FT-0296]: The Seven Years' War of 1756-63 was fought across five continents, lea
 done: 1 fact(s) posted
 
