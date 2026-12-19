@@ -1,11 +1,4 @@
 
-=== 2026-12-05T09:37:33Z  run 1214  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0486 recorded on main (attempt 1)
-posted fact [FT-0486]: Mozambique's flag features an AK-47 rifle laid over a hoe and book, ma
-done: 1 fact(s) posted
-
 === 2026-12-05T12:37:40Z  run 1215  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0270 recorded on main (attempt 1)
 posted fact [FT-0270]: The Kingdom of Hawaii was overthrown by American businessmen in 1893, 
+done: 1 fact(s) posted
+
+=== 2026-12-19T12:37:50Z  run 1271  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0143 recorded on main (attempt 1)
+posted fact [FT-0143]: Ethiopia is the only African country never colonized by a European pow
 done: 1 fact(s) posted
 
