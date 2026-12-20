@@ -1,25 +1,14 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-20",
  "topics": [
   {
-   "topic": "1861",
+   "topic": "italian",
    "tweet_id": "2133142644318502953",
    "likes": 1,
    "text": "The Risorgimento – Birth of a United Italy\n\nHistorical geopolitical scenario | 1859–1920\n\n1859–1861: The Birth of a Nation\n\nFor centuries, the Italian peninsula",
    "maps": [
-    "FM-0390",
     "FM-0060",
     "FM-0133"
-   ]
-  },
-  {
-   "topic": "soviet",
-   "tweet_id": "2133283550300631161",
-   "likes": 0,
-   "text": "The European Renaissance – A New Continental Order (1989–2050)\nAn alternative-history scenario based on the map.\n1989–2000: The Great European Reorganisation\nTh",
-   "maps": [
-    "FM-0124",
-    "FM-0284"
    ]
   }
  ]
