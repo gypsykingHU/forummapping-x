@@ -1,11 +1,4 @@
 
-=== 2026-12-06T09:37:39Z  run 1218  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0446 recorded on main (attempt 1)
-posted fact [FT-0446]: Dmitri Mendeleev's 1869 periodic table left gaps for elements no one h
-done: 1 fact(s) posted
-
 === 2026-12-06T12:37:44Z  run 1219  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0405 recorded on main (attempt 1)
 posted fact [FT-0405]: Estonia lets citizens vote online in national elections and file a tax
+done: 1 fact(s) posted
+
+=== 2026-12-20T12:37:39Z  run 1275  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0448 recorded on main (attempt 1)
+posted fact [FT-0448]: Russian scientists finally drilled into Antarctica's Lake Vostok in 20
 done: 1 fact(s) posted
 
