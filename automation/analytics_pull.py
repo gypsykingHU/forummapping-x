@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
-"""One-off analytics pull: every @forummapping post since START with its public metrics.
+"""Analytics pull: every @forummapping post since START with its public metrics, plus followers.
 
-    python automation/analytics_pull.py [--start 2026-10-01]
+    python automation/analytics_pull.py --start auto       # MONTHLY mode (the only scheduled use)
+    python automation/analytics_pull.py --start 2026-10-01 # manual one-off
+
+MONTHLY (Milan, 2026-12-20): analytics run ONCE every 4 weeks, on a Sunday. cron-job.org fires
+the workflow every Sunday; with --start auto this script exits at once (no API calls, $0) unless
+>= 27 days have passed since state/analytics_last.txt. When due it pulls the posts since the last
+run, saves followers, logs its spend to state/insights_spend.csv and stamps today's date.
 
 Writes reports/posts-YYYY-MM-DD.csv. Cost: X API owned reads, about $0.001 per post
 returned (about $1 for ~1,000 posts). Run from the 'Analytics pull' workflow, which has the
@@ -23,9 +29,44 @@ def oauth():
         resource_owner_secret=os.environ["X_ACCESS_TOKEN_SECRET"])
 
 
+LAST = os.path.join(REPO, "state", "analytics_last.txt")
+SPEND = os.path.join(REPO, "state", "insights_spend.csv")
+MIN_GAP_DAYS = 27
+
+
+def monthly_gate():
+    """Return the start date for this run, or None if the monthly run is not due."""
+    global START
+    today = datetime.date.today()
+    last = open(LAST).read().strip() if os.path.exists(LAST) else ""
+    if last:
+        gap = (today - datetime.date.fromisoformat(last)).days
+        if gap < MIN_GAP_DAYS:
+            print(f"monthly analytics: last run {last} ({gap} days ago) -- not due until "
+                  f"{datetime.date.fromisoformat(last) + datetime.timedelta(days=28)}. No API calls.")
+            return None
+        START = last
+    else:
+        START = (today - datetime.timedelta(days=28)).isoformat()
+    return START
+
+
+def log_spend(n_posts):
+    new = not os.path.exists(SPEND)
+    with open(SPEND, "a", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new:
+            w.writerow(["date", "what", "reads", "usd"])
+        w.writerow([datetime.date.today().isoformat(), "analytics monthly", n_posts + 1, f"{0.001 * (n_posts + 1):.4f}"])
+
+
 def main():
+    global START
+    monthly = START == "auto"
+    if monthly and monthly_gate() is None:
+        return
     s = oauth()
-    me = s.get("https://api.x.com/2/users/me")
+    me = s.get("https://api.x.com/2/users/me", params={"user.fields": "public_metrics"})
     if not me.ok:
         sys.exit(f"auth failed {me.status_code}: {me.text[:200]}")
     uid = me.json()["data"]["id"]
@@ -61,6 +102,19 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()) if rows else ["id"], lineterminator="\n")
         w.writeheader(); w.writerows(rows)
     print(f"{len(rows)} posts since {START} -> {out} (approx cost ${0.001 * len(rows) + 0.01:.2f})")
+    fol = me.json()["data"].get("public_metrics", {})
+    fpath = os.path.join(REPO, "state", "followers.csv")
+    new = not os.path.exists(fpath)
+    with open(fpath, "a", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new:
+            w.writerow(["date", "followers", "following", "posts", "listed"])
+        w.writerow([datetime.date.today().isoformat(), fol.get("followers_count"), fol.get("following_count"),
+                    fol.get("tweet_count"), fol.get("listed_count")])
+    print(f"followers {fol.get('followers_count')}, following {fol.get('following_count')}")
+    if monthly:
+        log_spend(len(rows))
+        open(LAST, "w").write(datetime.date.today().isoformat() + "\n")
 
 
 if __name__ == "__main__":

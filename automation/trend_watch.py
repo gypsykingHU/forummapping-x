@@ -146,9 +146,9 @@ def search_allowed_today():
     pace = lambda x: x / max(day - 1, 1) * days_in_month
     # projections, never above each job's own hard cap (mentions $2.30, tracking $0.55)
     if day > 1:
-        projected_others = min(pace(mentions), 2.30) + min(pace(tracking), 0.55)
+        projected_others = min(pace(mentions), 2.30) + 0.70     # + the once-a-month analytics pull
     else:                          # no history yet this month: assume the caps
-        projected_others = 2.30 + 0.45
+        projected_others = 2.30 + 0.70
     budget_left = MONTHLY_BUDGET_USD - projected_others
     allowed_month = max(0, int(budget_left / SEARCH_USD))
     allowed_by_today = allowed_month * day / days_in_month
@@ -205,7 +205,6 @@ def main():
         print(f"trend step failed (search unaffected): {e}")
     # learning loop: never let it break the search itself
     for step in (lambda: engage_insights.archive(data, out["fetched_at"]),
-                 lambda: engage_insights.measure_replies(session),
                  lambda: engage_insights.report()):
         try:
             step()

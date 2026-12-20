@@ -1,11 +1,11 @@
-name: Analytics pull (one-off, manual)
+name: Analytics pull (monthly, every 4 weeks on Sunday)
 
 on:
   workflow_dispatch:
     inputs:
       start:
-        description: 'Start date (YYYY-MM-DD)'
-        default: '2026-10-01'
+        description: 'auto = monthly gate (runs only if 27+ days since last); or a start date YYYY-MM-DD'
+        default: 'auto'
 
 permissions:
   contents: write
@@ -25,12 +25,12 @@ jobs:
           X_API_KEY_SECRET: ${{ secrets.X_API_KEY_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
-        run: python automation/analytics_pull.py --start "${{ inputs.start }}"
+        run: python automation/analytics_pull.py --start "${{ inputs.start || 'auto' }}"
       - name: Save report
         run: |
           git config user.name "forummapping-bot"
           git config user.email "forummapping-bot@users.noreply.github.com"
-          git add reports/
+          git add reports/ state/ 2>/dev/null || true
           git commit -m "analytics pull $(date -u +%F)" || echo "nothing to commit"
           for attempt in 1 2 3; do
             if git fetch origin main && git rebase origin/main && git push; then break; fi

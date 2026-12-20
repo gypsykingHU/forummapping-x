@@ -90,3 +90,11 @@ engage/queue.json and the Claude picker step removed).
 - Budget (2026-12-01): engage/insights addition capped at $3/month. Mentions cap $2.30, own-post tracking cap
   $0.55; trend_watch.py searches only as often as the remaining budget allows (projected from the month's
   pace in state/insights_spend.csv, spread evenly). Daily when mentions are quiet, every few days when busy.
+
+## Analytics: once every 4 weeks (2026-12-20)
+- Daily own-post/follower tracking (perf_tracker.py) removed from the trend-watch workflow.
+- "Analytics pull" workflow, input start=auto: cron-job.org fires it every Sunday 06:05; it only spends
+  (~$0.65 of X owned reads) when >= 27 days have passed since state/analytics_last.txt, else exits with no
+  API calls. Runs: 2027-01-17, 02-14, 03-14 ... (every 4th Sunday). Writes reports/posts-YYYY-MM-DD.csv + followers.
+- Claude task "forummapping-monthly-analysis" writes the write-up the same Sunday, then re-arms itself +28 days.
+- No ad-hoc analytics pulls outside this cycle.
