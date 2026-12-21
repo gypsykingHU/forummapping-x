@@ -1,11 +1,4 @@
 
-=== 2026-12-07T15:37:34Z  run 1224  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0267 recorded on main (attempt 1)
-posted fact [FT-0267]: Texas spent nine years as an independent nation, the Republic of Texas
-done: 1 fact(s) posted
-
 === 2026-12-07T21:37:35Z  run 1225  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0277 recorded on main (attempt 1)
 posted fact [FT-0277]: East Timor was occupied by Indonesia from 1975 until a UN-backed vote 
+done: 1 fact(s) posted
+
+=== 2026-12-21T21:37:59Z  run 1281  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0487 recorded on main (attempt 1)
+posted fact [FT-0487]: Belize's flag is often cited as the most detailed national flag in the
 done: 1 fact(s) posted
 
