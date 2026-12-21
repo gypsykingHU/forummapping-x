@@ -1,1 +1,2 @@
 - 2026-11-30: no change, sample too small (only 'map' group has >=10 posts, median 1271 impr; no per-topic split; engage topic signal is median 0 likes, no replies measured yet). Kept historical-first thread selection.
+2026-12-21: threads leaned to history-adjacent/identity themes only where available (no unused historical maps left); Wars & conflicts signal noted, sample too small elsewhere. Wrote 2 threads (language families, name origins); Wikipedia fetch unavailable so only map-visible claims used, 4 more threads deferred.
