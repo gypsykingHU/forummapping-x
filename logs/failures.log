@@ -1,11 +1,4 @@
 
-=== 2026-12-07T12:37:34Z  run 1223  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0361 recorded on main (attempt 1)
-posted fact [FT-0361]: In the poorest countries, farming makes up close to half the economy; 
-done: 1 fact(s) posted
-
 === 2026-12-07T15:37:34Z  run 1224  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0492 recorded on main (attempt 1)
 posted fact [FT-0492]: Thailand's official calendar runs on the Buddhist Era, roughly 543 yea
+done: 1 fact(s) posted
+
+=== 2026-12-21T15:38:06Z  run 1280  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0277 recorded on main (attempt 1)
+posted fact [FT-0277]: East Timor was occupied by Indonesia from 1975 until a UN-backed vote 
 done: 1 fact(s) posted
 
