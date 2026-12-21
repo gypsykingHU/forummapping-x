@@ -1,11 +1,4 @@
 
-=== 2026-12-06T21:37:31Z  run 1221  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0157 recorded on main (attempt 1)
-posted fact [FT-0157]: The Code of Hammurabi (~1750 BC) is one of the oldest surviving law co
-done: 1 fact(s) posted
-
 === 2026-12-07T09:37:40Z  run 1222  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0453 recorded on main (attempt 1)
 posted fact [FT-0453]: Denim" traces to "de Nîmes," the French city where the tough cotton tw
+done: 1 fact(s) posted
+
+=== 2026-12-21T09:37:43Z  run 1278  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0146 recorded on main (attempt 1)
+posted fact [FT-0146]: Sweden's Vasa warship sank in 1628, twenty minutes into its maiden voy
 done: 1 fact(s) posted
 
