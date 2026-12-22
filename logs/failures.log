@@ -1,11 +1,4 @@
 
-=== 2026-12-08T09:37:37Z  run 1226  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0333 recorded on main (attempt 1)
-posted fact [FT-0333]: Chongqing's administrative population tops 30 million, more than sever
-done: 1 fact(s) posted
-
 === 2026-12-08T12:37:35Z  run 1227  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0461 recorded on main (attempt 1)
 posted fact [FT-0461]: Ostracize" comes from ancient Athens, where citizens could vote to exi
+done: 1 fact(s) posted
+
+=== 2026-12-22T12:37:38Z  run 1283  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0345 recorded on main (attempt 1)
+posted fact [FT-0345]: Mandarin has no alphabet at all; its logographic script unites readers
 done: 1 fact(s) posted
 
