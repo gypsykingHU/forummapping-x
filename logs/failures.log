@@ -1,11 +1,4 @@
 
-=== 2026-12-08T21:37:39Z  run 1229  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0305 recorded on main (attempt 1)
-posted fact [FT-0305]: The Voynich Manuscript, carbon-dated to the early 1400s, remains undec
-done: 1 fact(s) posted
-
 === 2026-12-09T09:37:32Z  run 1230  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0413 recorded on main (attempt 1)
 posted fact [FT-0413]: Roughly 90% of Canadians live within 160 km of the US border, hugging 
+done: 1 fact(s) posted
+
+=== 2026-12-23T09:37:47Z  run 1286  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0286 recorded on main (attempt 1)
+posted fact [FT-0286]: The Taiping Rebellion of the 1850s-60s, led by a man who believed he w
 done: 1 fact(s) posted
 
