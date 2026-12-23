@@ -1,11 +1,4 @@
 
-=== 2026-12-09T15:37:37Z  run 1232  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0484 recorded on main (attempt 1)
-posted fact [FT-0484]: Kosovo and Montenegro both use the euro as their currency despite not 
-done: 1 fact(s) posted
-
 === 2026-12-09T21:37:33Z  run 1233  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0398 recorded on main (attempt 1)
 posted fact [FT-0398]: China now publishes more scientific research papers each year than the
+done: 1 fact(s) posted
+
+=== 2026-12-23T21:37:38Z  run 1289  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0459 recorded on main (attempt 1)
+posted fact [FT-0459]: The words "slave" and "Slav" share a root, a grim linguistic fossil fr
 done: 1 fact(s) posted
 
