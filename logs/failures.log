@@ -1,11 +1,4 @@
 
-=== 2026-12-10T15:37:56Z  run 1236  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0396 recorded on main (attempt 1)
-posted fact [FT-0396]: More than 70% of young South Koreans now enroll in university, one of 
-done: 1 fact(s) posted
-
 === 2026-12-10T21:37:36Z  run 1237  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0479 recorded on main (attempt 1)
 posted fact [FT-0479]: Somaliland has run itself as a de facto independent state since 1991, 
+done: 1 fact(s) posted
+
+=== 2026-12-24T21:37:40Z  run 1293  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0246 recorded on main (attempt 1)
+posted fact [FT-0246]: The United States has leased Guantanamo Bay from Cuba since 1903 for a
 done: 1 fact(s) posted
 
