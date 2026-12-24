@@ -1,11 +1,4 @@
 
-=== 2026-12-09T21:37:33Z  run 1233  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0148 recorded on main (attempt 1)
-posted fact [FT-0148]: Passenger flight has gotten slower: Concorde crossed New York-London i
-done: 1 fact(s) posted
-
 === 2026-12-10T09:37:34Z  run 1234  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0459 recorded on main (attempt 1)
 posted fact [FT-0459]: The words "slave" and "Slav" share a root, a grim linguistic fossil fr
+done: 1 fact(s) posted
+
+=== 2026-12-24T09:37:47Z  run 1290  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0423 recorded on main (attempt 1)
+posted fact [FT-0423]: Basketball was invented in 1891 in Springfield, Massachusetts, by Cana
 done: 1 fact(s) posted
 
