@@ -1,11 +1,4 @@
 
-=== 2026-12-11T12:37:34Z  run 1239  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0312 recorded on main (attempt 1)
-posted fact [FT-0312]: Only one of Magellan's original five ships, and roughly 18 of his roug
-done: 1 fact(s) posted
-
 === 2026-12-11T15:37:33Z  run 1240  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0252 recorded on main (attempt 1)
 posted fact [FT-0252]: Death Valley recorded 56.7°C in 1913, still generally accepted as the 
+done: 1 fact(s) posted
+
+=== 2026-12-25T15:37:37Z  run 1296  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0121 recorded on main (attempt 1)
+posted fact [FT-0121]: The Eiffel Tower was supposed to be demolished after 20 years — it was
 done: 1 fact(s) posted
 
