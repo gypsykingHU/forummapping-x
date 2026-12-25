@@ -1,11 +1,4 @@
 
-=== 2026-12-11T15:37:33Z  run 1240  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0439 recorded on main (attempt 1)
-posted fact [FT-0439]: The first successful human heart transplant happened not in the US or 
-done: 1 fact(s) posted
-
 === 2026-12-11T21:37:36Z  run 1241  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0121 recorded on main (attempt 1)
 posted fact [FT-0121]: The Eiffel Tower was supposed to be demolished after 20 years — it was
+done: 1 fact(s) posted
+
+=== 2026-12-25T21:37:37Z  run 1297  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0363 recorded on main (attempt 1)
+posted fact [FT-0363]: National unemployment rates range from under 1% to more than 25%, depe
 done: 1 fact(s) posted
 
