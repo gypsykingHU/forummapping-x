@@ -1,11 +1,4 @@
 
-=== 2026-12-11T21:37:36Z  run 1241  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0427 recorded on main (attempt 1)
-posted fact [FT-0427]: Only sparkling wine from France's Champagne region can legally be call
-done: 1 fact(s) posted
-
 === 2026-12-12T09:37:42Z  run 1242  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0363 recorded on main (attempt 1)
 posted fact [FT-0363]: National unemployment rates range from under 1% to more than 25%, depe
+done: 1 fact(s) posted
+
+=== 2026-12-26T09:37:41Z  run 1298  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0350 recorded on main (attempt 1)
+posted fact [FT-0350]: India is home to more Muslims than Saudi Arabia and Iraq combined, des
 done: 1 fact(s) posted
 
