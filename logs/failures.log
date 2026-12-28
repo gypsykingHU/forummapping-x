@@ -1,11 +1,4 @@
 
-=== 2026-12-13T21:37:35Z  run 1249  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0279 recorded on main (attempt 1)
-posted fact [FT-0279]: Somaliland has run its own government, currency and passports since 19
-done: 1 fact(s) posted
-
 === 2026-12-14T09:37:31Z  run 1250  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0241 recorded on main (attempt 1)
 posted fact [FT-0241]: Under the 1920 Svalbard Treaty, citizens of any signatory country can 
+done: 1 fact(s) posted
+
+=== 2026-12-28T09:37:38Z  run 1306  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0294 recorded on main (attempt 1)
+posted fact [FT-0294]: The 1648 Peace of Westphalia, ending the Thirty Years' War, is widely 
 done: 1 fact(s) posted
 
