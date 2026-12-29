@@ -1,11 +1,4 @@
 
-=== 2026-12-15T12:37:32Z  run 1255  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0002 recorded on main (attempt 1)
-posted fact [FT-0002]: The Mongol Empire covered ~23 million km² at its peak — the largest co
-done: 1 fact(s) posted
-
 === 2026-12-15T15:37:34Z  run 1256  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0075 recorded on main (attempt 1)
 posted fact [FT-0075]: Finland has an estimated 188,000 lakes — roughly one for every 30 Finn
+done: 1 fact(s) posted
+
+=== 2026-12-29T15:37:38Z  run 1312  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0351 recorded on main (attempt 1)
+posted fact [FT-0351]: There are now more Christians living in Sub-Saharan Africa than in Eur
 done: 1 fact(s) posted
 
