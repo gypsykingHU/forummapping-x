@@ -1,11 +1,4 @@
 
-=== 2026-12-16T15:37:32Z  run 1260  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0309 recorded on main (attempt 1)
-posted fact [FT-0309]: Ming China's Zheng He commanded treasure fleets in the early 1400s wit
-done: 1 fact(s) posted
-
 === 2026-12-16T21:37:54Z  run 1261  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0177 recorded on main (attempt 1)
 posted fact [FT-0177]: In Norway, about 9 in 10 new cars sold are electric. In the US, it's r
+done: 1 fact(s) posted
+
+=== 2026-12-30T21:37:43Z  run 1317  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0416 recorded on main (attempt 1)
+posted fact [FT-0416]: Five of the world's ten tallest buildings now stand in Asia or the Gul
 done: 1 fact(s) posted
 
