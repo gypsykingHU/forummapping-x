@@ -1,11 +1,4 @@
 
-=== 2026-12-16T12:37:36Z  run 1259  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0485 recorded on main (attempt 1)
-posted fact [FT-0485]: Scottish banks legally back their own banknotes with rarely seen "Gian
-done: 1 fact(s) posted
-
 === 2026-12-16T15:37:32Z  run 1260  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0227 recorded on main (attempt 1)
 posted fact [FT-0227]: The Congo River plunges to depths of over 220 metres in places, making
+done: 1 fact(s) posted
+
+=== 2026-12-30T15:38:04Z  run 1316  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0177 recorded on main (attempt 1)
+posted fact [FT-0177]: In Norway, about 9 in 10 new cars sold are electric. In the US, it's r
 done: 1 fact(s) posted
 
