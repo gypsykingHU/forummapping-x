@@ -1,11 +1,4 @@
 
-=== 2026-12-17T21:37:39Z  run 1265  status=success
-facts: read 1106 rows from origin/main (authoritative)
-fact bank: 1106/1106 used at least once (100.0%), 0 never posted
-state: FT-0149 recorded on main (attempt 1)
-posted fact [FT-0149]: The Apollo 11 guidance computer had less processing power than a moder
-done: 1 fact(s) posted
-
 === 2026-12-18T09:37:38Z  run 1266  status=success
 facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
@@ -396,5 +389,12 @@ facts: read 1106 rows from origin/main (authoritative)
 fact bank: 1106/1106 used at least once (100.0%), 0 never posted
 state: FT-0238 recorded on main (attempt 1)
 posted fact [FT-0238]: The Ural Mountains are the conventional dividing line between Europe a
+done: 1 fact(s) posted
+
+=== 2027-01-01T09:37:32Z  run 1322  status=success
+facts: read 1106 rows from origin/main (authoritative)
+fact bank: 1106/1106 used at least once (100.0%), 0 never posted
+state: FT-0395 recorded on main (attempt 1)
+posted fact [FT-0395]: Finland scrapped most standardized testing decades ago, yet its studen
 done: 1 fact(s) posted
 
