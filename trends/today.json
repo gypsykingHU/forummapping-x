@@ -1,13 +1,25 @@
 {
- "date": "2026-12-21",
+ "date": "2027-01-02",
  "topics": [
   {
-   "topic": "italy",
-   "tweet_id": "2133142644318502953",
-   "likes": 1,
-   "text": "The Risorgimento – Birth of a United Italy\n\nHistorical geopolitical scenario | 1859–1920\n\n1859–1861: The Birth of a Nation\n\nFor centuries, the Italian peninsula",
+   "topic": "empire",
+   "tweet_id": "2136856369059758531",
+   "likes": 117,
+   "text": "This map shows the Neo-Babylonian Empire near its height in the sixth century BC. Its capital was one of the most celebrated cities in the ancient world, and it",
    "maps": [
-    "FM-0133"
+    "FM-0087",
+    "FM-0013"
+   ]
+  },
+  {
+   "topic": "french",
+   "tweet_id": "2138311891990560917",
+   "likes": 2,
+   "text": "📜 Toute l'histoire de la France en 42 minutes: 280K views. The channel has 9.54K subscribers, and the whole story is the hook. 🗺️\n\nFranceLocalHistory (@FranceLo",
+   "maps": [
+    "FM-0003",
+    "FM-0151",
+    "FM-0540"
    ]
   }
  ]
